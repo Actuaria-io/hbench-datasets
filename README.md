@@ -436,7 +436,7 @@ steps before it are manual:
    images** or **Pin images**, by the version's environment policy), and commit the
    `images.lock.json` and `generated.lock.json` from its `locks-<image>` artifact in a pull request.
    Merge it.
-5. **Run Release dataset** with `sets`, such as `federal-register@1.0 computer-use-browser@1.0`, and
+5. **Run Release dataset** with `sets`, such as `federal-register@1.0 aca-fl@1.0.1`, and
    `hbench_version`, such as `v0.5.0`. Tick `dry_run` first to see the checks and the plan without
    publishing anything.
 
