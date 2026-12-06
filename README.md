@@ -461,7 +461,7 @@ under [Verifying a dataset](#verifying-a-dataset), and the index lists a version
 signature verifies. Publish runs on GitHub-hosted runners and:
 
 1. refuses to run unless that hbench release has `hbench datasets push`, installing it only after
-   checking `SHA256SUMS` and its build provenance;
+   checking its `SHA256SUMS`;
 2. refuses to overwrite a tag that already exists;
 3. fetches the source at its pinned commit, or generates it, and checks its task count and images
    against the descriptor; for a version that pins its images, refuses an `images.lock.json` that is
