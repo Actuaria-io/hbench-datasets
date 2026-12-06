@@ -12,7 +12,7 @@ on:
         required: true
         type: string
       hbench_version:
-        description: node-q/hbench release that packs and pushes, such as v0.3.0
+        description: Actuaria-io/hbench release that packs and pushes, such as v0.3.0
         required: true
         type: string
       update_index:
@@ -60,7 +60,7 @@ env:
   REGISTRY: ghcr.io
   REPOSITORY: ghcr.io/node-q/hbench-datasets/${{ inputs.dataset }}
   # Only main publishes: the signature must name publish.yml at refs/heads/main, as dataset_index.py checks.
-  CERTIFICATE_IDENTITY_REGEXP: ^https://github\.com/node-q/hbench-datasets/\.github/workflows/publish\.yml@refs/heads/main$
+  CERTIFICATE_IDENTITY_REGEXP: ^https://github\.com/(node-q|Actuaria-io)/hbench-datasets/\.github/workflows/publish\.yml@refs/heads/main$
   CERTIFICATE_OIDC_ISSUER: https://token.actions.githubusercontent.com
   # hbench datasets push is not released yet: the guard also checks that it takes every flag the push step passes.
   HBENCH_PUSH_FLAGS: --descriptor --to
@@ -83,7 +83,7 @@ jobs:
         run: |
           scripts/install-hbench.sh "$HBENCH_VERSION" "$RUNNER_TEMP/hbench"
           if ! push_help="$("$RUNNER_TEMP/hbench/hbench" datasets push --help 2>&1)"; then
-            echo "::error title=No hbench datasets push::node-q/hbench $HBENCH_VERSION has no 'hbench datasets push'. Publishing waits for an hbench release with the publisher commands. Nothing was pushed."
+            echo "::error title=No hbench datasets push::Actuaria-io/hbench $HBENCH_VERSION has no 'hbench datasets push'. Publishing waits for an hbench release with the publisher commands. Nothing was pushed."
             exit 1
           fi
           for flag in $HBENCH_PUSH_FLAGS; do
@@ -281,7 +281,7 @@ jobs:
             echo
             echo "- Reference: \`$REPOSITORY:$VERSION\`"
             echo "- Manifest digest: \`$DIGEST\`"
-            echo "- Packed by node-q/hbench $HBENCH_VERSION from \`$SOURCE_DESCRIPTOR\`"
+            echo "- Packed by Actuaria-io/hbench $HBENCH_VERSION from \`$SOURCE_DESCRIPTOR\`"
             if [[ "$JOB_STATUS" != success ]]; then
               echo
               echo "**Not published.** The tag was pushed, but this run did not finish signing, attesting and attaching metadata. Delete this package version before running again."

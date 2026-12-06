@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-readonly HBENCH_REPOSITORY=node-q/hbench
-readonly HBENCH_RELEASE_WORKFLOW=node-q/hbench/.github/workflows/release.yml
+readonly HBENCH_REPOSITORY=Actuaria-io/hbench
+readonly HBENCH_RELEASE_WORKFLOW=Actuaria-io/hbench/.github/workflows/release.yml
 
 fail() {
   echo "install-hbench.sh: $*" >&2

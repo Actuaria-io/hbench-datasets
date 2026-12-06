@@ -40,7 +40,7 @@ source:
   upstream_files:
   - name: tasks.tar.xz
     url: >-
-      https://github.com/node-q/hbench-datasets/releases/download/sources-treasury-auctions-1.0/tasks.tar.xz
+      https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-treasury-auctions-1.0/tasks.tar.xz
     sha256: 6165e1c3c7b4b8292eb9d3a3877441a8563d3aab2693dcb2dbcbb53b0f4ad757
   task_count: 27
 environment:

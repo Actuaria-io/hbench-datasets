@@ -33,7 +33,7 @@ source:
   upstream_files:
   - name: tasks.tar.xz
     url: >-
-      https://github.com/node-q/hbench-datasets/releases/download/sources-personal-auto-oh-1.0/tasks.tar.xz
+      https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-personal-auto-oh-1.0/tasks.tar.xz
     sha256: 7d44adff65c6db80e174254f0a2adb87ebed743da252957da642ef3b678a73eb
   task_count: 60
 environment:

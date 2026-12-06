@@ -17,7 +17,7 @@ on:
         default: "40"
         type: string
       hbench_version:
-        description: node-q/hbench release that runs the tasks
+        description: Actuaria-io/hbench release that runs the tasks
         required: true
         default: v0.3.0
         type: string

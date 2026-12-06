@@ -6,11 +6,11 @@ from environment_images import pinned_image, tag_reference
 from images_lock import IMAGES_LOCK_FILENAME, load_images_lock, mirror_name, mirror_repository
 from source_descriptor import load_descriptor
 
-CERTIFICATE_IDENTITY_REGEXP = "^https://github.com/node-q/hbench-datasets/.github/workflows/publish.yml@"
-MIRROR_CERTIFICATE_IDENTITY_REGEXP = "^https://github.com/node-q/hbench-datasets/.github/workflows/mirror-images.yml@"
+CERTIFICATE_IDENTITY_REGEXP = "^https://github.com/(node-q|Actuaria-io)/hbench-datasets/.github/workflows/publish.yml@"
+MIRROR_CERTIFICATE_IDENTITY_REGEXP = "^https://github.com/(node-q|Actuaria-io)/hbench-datasets/.github/workflows/mirror-images.yml@"
 CERTIFICATE_OIDC_ISSUER = "https://token.actions.githubusercontent.com"
 BUILD_IMAGES_CERTIFICATE_IDENTITY_REGEXP = (
-    "^https://github.com/node-q/hbench-datasets/.github/workflows/build-images.yml@"
+    "^https://github.com/(node-q|Actuaria-io)/hbench-datasets/.github/workflows/build-images.yml@"
 )
 REGISTRY_NAMESPACE = "oci://ghcr.io/node-q/hbench-datasets"
 
@@ -142,7 +142,7 @@ def release_notes(descriptor, repository, digest, hbench_version, run_url, image
     if source.get("kind") == "generated":
         lines += generated_source_lines(source)
     lines += [
-        f"- Packed by node-q/hbench {hbench_version}: {run_url}",
+        f"- Packed by Actuaria-io/hbench {hbench_version}: {run_url}",
         "",
         "## Run it",
         "",
@@ -158,7 +158,7 @@ def release_notes(descriptor, repository, digest, hbench_version, run_url, image
         f"cosign verify {repository}@{digest} \\",
         f"  --certificate-identity-regexp '{CERTIFICATE_IDENTITY_REGEXP}' \\",
         f"  --certificate-oidc-issuer {CERTIFICATE_OIDC_ISSUER}",
-        f"gh attestation verify oci://{repository}@{digest} --repo node-q/hbench-datasets",
+        f"gh attestation verify oci://{repository}@{digest} --repo Actuaria-io/hbench-datasets",
         "```",
         "",
         "`croissant.json` is the dataset's Croissant 1.1 metadata, also attached to the manifest as a referrer.",

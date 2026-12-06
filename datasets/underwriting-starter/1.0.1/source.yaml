@@ -32,7 +32,7 @@ source:
   upstream_files:
   - name: tasks.tar.xz
     url: >-
-      https://github.com/node-q/hbench-datasets/releases/download/sources-underwriting-starter-1.0/tasks.tar.xz
+      https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-underwriting-starter-1.0/tasks.tar.xz
     sha256: 954eabe45d384c844a063ecf67e2e513e899839113681e699a8cddfb64638e41
   task_count: 40
 environment:

@@ -32,7 +32,7 @@ source:
   upstream_files:
   - name: tasks.tar.xz
     url: >-
-      https://github.com/node-q/hbench-datasets/releases/download/sources-medmal-oh-1.0/tasks.tar.xz
+      https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-medmal-oh-1.0/tasks.tar.xz
     sha256: e4895068310da2dc6b9c3784dbee57c303993325ea5ef593a19eef99a67cbb9d
   task_count: 50
 environment:

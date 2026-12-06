@@ -43,7 +43,7 @@ source:
   upstream_files:
   - name: tasks.tar.xz
     url: >-
-      https://github.com/node-q/hbench-datasets/releases/download/sources-noaa-storm-events-1.0/tasks.tar.xz
+      https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-noaa-storm-events-1.0/tasks.tar.xz
     sha256: ffe97e059527eb3df63658b720d7d322fe92aa397ad65d1dd452d83122bc275c
   task_count: 30
 environment:

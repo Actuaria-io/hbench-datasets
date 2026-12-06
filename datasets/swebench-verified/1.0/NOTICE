@@ -5,7 +5,7 @@ This dataset is 456 task directories that node-q generates from SWE-bench Verifi
 of its 500 that is from a repository under a permissive licence, has a base image and is valid. They
 are written by adapters/swebench in
 
-    https://github.com/node-q/hbench-datasets
+    https://github.com/Actuaria-io/hbench-datasets
 
 from
 
@@ -165,4 +165,4 @@ Removal requests
 ----------------
 
 To ask for material in this dataset to be removed, or to report a licence problem, use the private
-report form at https://github.com/node-q/hbench-datasets/security/advisories/new.
+report form at https://github.com/Actuaria-io/hbench-datasets/security/advisories/new.

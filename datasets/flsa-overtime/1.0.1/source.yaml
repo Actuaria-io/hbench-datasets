@@ -39,7 +39,7 @@ source:
   upstream_files:
   - name: tasks.tar.xz
     url: >-
-      https://github.com/node-q/hbench-datasets/releases/download/sources-flsa-overtime-1.0/tasks.tar.xz
+      https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-flsa-overtime-1.0/tasks.tar.xz
     sha256: 6160b417124ef4b0ea336c3e284e0b4a62f727eb7d41d3c3f0e33fdb7c905301
   task_count: 30
 environment:

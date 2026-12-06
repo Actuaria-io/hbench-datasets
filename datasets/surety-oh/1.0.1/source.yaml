@@ -33,7 +33,7 @@ source:
   upstream_files:
   - name: tasks.tar.xz
     url: >-
-      https://github.com/node-q/hbench-datasets/releases/download/sources-surety-oh-1.0/tasks.tar.xz
+      https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-surety-oh-1.0/tasks.tar.xz
     sha256: 6fb74ca70da876eafaf09825ef2a42590bafc361d8c3b7db5d08431bd28f38f0
   task_count: 47
 environment:
