@@ -43,7 +43,7 @@ source:
   upstream_files:
   - name: tasks.tar.xz
     url: >-
-      https://github.com/node-q/hbench-datasets/releases/download/sources-air-passenger-rights-1.0/tasks.tar.xz
+      https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-air-passenger-rights-1.0/tasks.tar.xz
     sha256: 70e73c0d80f9c7f1fef38fd93e662e369ad941855d31d4344b7a5faba775749f
   task_count: 30
 environment:

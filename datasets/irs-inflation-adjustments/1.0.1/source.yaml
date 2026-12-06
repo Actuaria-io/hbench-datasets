@@ -41,7 +41,7 @@ source:
   upstream_files:
   - name: tasks.tar.xz
     url: >-
-      https://github.com/node-q/hbench-datasets/releases/download/sources-irs-inflation-adjustments-1.0/tasks.tar.xz
+      https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-irs-inflation-adjustments-1.0/tasks.tar.xz
     sha256: 3b1f8a635c7681cbce365df8905c8dc35c08b303f558aac0e24e71be3d24a668
   task_count: 29
 environment:

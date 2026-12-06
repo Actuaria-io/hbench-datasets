@@ -35,7 +35,7 @@ source:
   upstream_files:
   - name: tasks.tar.xz
     url: >-
-      https://github.com/node-q/hbench-datasets/releases/download/sources-aca-oh-1.0/tasks.tar.xz
+      https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-aca-oh-1.0/tasks.tar.xz
     sha256: 8d4a2386127ea03d2a07b2bef4dbc33e941ff64bb6e025b63d3739dfcbd36ce1
   task_count: 46
 environment:

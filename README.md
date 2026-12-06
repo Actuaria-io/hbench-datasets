@@ -1,10 +1,10 @@
 # hbench-datasets
 
-Benchmark datasets for [hbench](https://github.com/node-q/hbench) (`node-q/hbench`), the CLI that
+Benchmark datasets for [hbench](https://github.com/Actuaria-io/hbench) (`Actuaria-io/hbench`), the CLI that
 runs AI agents on benchmark tasks in Docker, published as signed OCI artifacts.
 
 **Nothing is published yet.** The publish workflow is ready, but it refuses to run until a
-node-q/hbench release has `hbench datasets push`.
+Actuaria-io/hbench release has `hbench datasets push`.
 
 ## What's here
 
@@ -99,7 +99,7 @@ registry keeps serving it to jobs that name it.
 
 ## Listing a version on the Actuaria Market Place
 
-A version listed on the Market Place (node-q/hbench-studio, `market/`) carries what it shows, next to `source.yaml`.
+A version listed on the Market Place (Actuaria-io/hbench-studio, `market/`) carries what it shows, next to `source.yaml`.
 None of it is published with the dataset.
 
 | File | What | Written by |
@@ -132,14 +132,14 @@ The signature, made by this repository's publish workflow:
 
 ```sh
 cosign verify ghcr.io/node-q/hbench-datasets/terminal-bench-2:1.0 \
-  --certificate-identity https://github.com/node-q/hbench-datasets/.github/workflows/publish.yml@refs/heads/main \
+  --certificate-identity https://github.com/Actuaria-io/hbench-datasets/.github/workflows/publish.yml@refs/heads/main \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com
 ```
 
 The build provenance:
 
 ```sh
-gh attestation verify oci://ghcr.io/node-q/hbench-datasets/terminal-bench-2:1.0 --repo node-q/hbench-datasets
+gh attestation verify oci://ghcr.io/node-q/hbench-datasets/terminal-bench-2:1.0 --repo Actuaria-io/hbench-datasets
 ```
 
 The Croissant metadata is a referrer of the dataset's manifest:
@@ -174,7 +174,7 @@ To verify a mirrored image, take its digest from the version's `images.lock.json
 
 ```sh
 cosign verify ghcr.io/node-q/hbench-envs/terminal-bench@sha256:<digest> \
-  --certificate-identity-regexp '^https://github.com/node-q/hbench-datasets/.github/workflows/mirror-images.yml@' \
+  --certificate-identity-regexp '^https://github.com/Actuaria-io/hbench-datasets/.github/workflows/mirror-images.yml@' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com
 ```
 
@@ -271,7 +271,7 @@ To build an image, a maintainer:
 
 ```sh
 cosign verify ghcr.io/node-q/hbench-envs@sha256:<digest> \
-  --certificate-identity-regexp '^https://github.com/node-q/hbench-datasets/.github/workflows/build-images.yml@' \
+  --certificate-identity-regexp '^https://github.com/Actuaria-io/hbench-datasets/.github/workflows/build-images.yml@' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com
 ```
 
@@ -454,14 +454,14 @@ runs **Index** once at the end. Its summary lists each set's source release, man
 index entry.
 
 **Publish** can also be run on its own, for one version, with the dataset, the version and the
-node-q/hbench release to pack with; it then updates the index itself, as before. Release dataset
+Actuaria-io/hbench release to pack with; it then updates the index itself, as before. Release dataset
 calls it with `update_index: false`, so that one release updates the index once. Either way the
 signature and the attestation name `publish.yml@refs/heads/main`, so they verify with the commands
 under [Verifying a dataset](#verifying-a-dataset), and the index lists a version only once that
 signature verifies. Publish runs on GitHub-hosted runners and:
 
 1. refuses to run unless that hbench release has `hbench datasets push`, installing it only after
-   checking `SHA256SUMS` and its build provenance;
+   checking its `SHA256SUMS`;
 2. refuses to overwrite a tag that already exists;
 3. fetches the source at its pinned commit, or generates it, and checks its task count and images
    against the descriptor; for a version that pins its images, refuses an `images.lock.json` that is

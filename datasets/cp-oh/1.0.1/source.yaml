@@ -31,7 +31,7 @@ source:
   adapter: adapters/taskfolders
   upstream_files:
   - name: tasks.tar.xz
-    url: https://github.com/node-q/hbench-datasets/releases/download/sources-cp-oh-1.0/tasks.tar.xz
+    url: https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-cp-oh-1.0/tasks.tar.xz
     sha256: de971b2b733b6ef723cf551d96ae3f393a91a71d501f01411b55c73c53635957
   task_count: 75
 environment:

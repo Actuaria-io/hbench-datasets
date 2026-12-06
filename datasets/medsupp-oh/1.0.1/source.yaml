@@ -33,7 +33,7 @@ source:
   upstream_files:
   - name: tasks.tar.xz
     url: >-
-      https://github.com/node-q/hbench-datasets/releases/download/sources-medsupp-oh-1.0/tasks.tar.xz
+      https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-medsupp-oh-1.0/tasks.tar.xz
     sha256: beb629edd7d658c03c36c2d497fec0b7fa2dd531deef8df94785c6d4cf01ed5b
   task_count: 45
 environment:

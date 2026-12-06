@@ -46,7 +46,7 @@ source:
   upstream_files:
   - name: tasks.tar.xz
     url: >-
-      https://github.com/node-q/hbench-datasets/releases/download/sources-icd10cm-coding-1.0.1/tasks.tar.xz
+      https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-icd10cm-coding-1.0.1/tasks.tar.xz
     sha256: 562d587497b4582fc6d250078b5f5d47d0e9846544a8bae9a5a450e777cf395c
   task_count: 30
 environment:

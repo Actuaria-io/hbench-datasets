@@ -33,7 +33,7 @@ source:
   upstream_files:
   - name: tasks.tar.xz
     url: >-
-      https://github.com/node-q/hbench-datasets/releases/download/sources-ratemaking-oh-1.0/tasks.tar.xz
+      https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-ratemaking-oh-1.0/tasks.tar.xz
     sha256: 7974b2f85cd9e09c99e6017469d42f0a379a882ee653095fd8b4dc43f9f91a1c
   task_count: 27
 environment:

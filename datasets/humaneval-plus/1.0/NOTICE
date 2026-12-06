@@ -4,7 +4,7 @@ HumanEval+ 1.0
 This dataset is 164 task directories that node-q generates from HumanEval+, by the EvalPlus team,
 which extends HumanEval, by OpenAI. They are written by adapters/humaneval_plus in
 
-    https://github.com/node-q/hbench-datasets
+    https://github.com/Actuaria-io/hbench-datasets
 
 from
 

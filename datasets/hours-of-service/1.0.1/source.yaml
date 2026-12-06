@@ -40,7 +40,7 @@ source:
   upstream_files:
   - name: tasks.tar.xz
     url: >-
-      https://github.com/node-q/hbench-datasets/releases/download/sources-hours-of-service-1.0/tasks.tar.xz
+      https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-hours-of-service-1.0/tasks.tar.xz
     sha256: a0dd0113a3580625129214e317666aba9aa343bfc82e3c56d55856af8b9a1986
   task_count: 30
 environment:

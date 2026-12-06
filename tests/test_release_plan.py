@@ -40,7 +40,7 @@ class SourceReleasesTest(unittest.TestCase):
     def test_lists_only_this_repository_releases(self):
         releases = release_plan.source_releases(
             self.descriptor(
-                "https://github.com/node-q/hbench-datasets/releases/download/sources-a-1.0/tasks.tar.xz",
+                "https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-a-1.0/tasks.tar.xz",
                 "https://example.org/upstream.parquet",
             )
         )
@@ -52,7 +52,7 @@ class SourceReleasesTest(unittest.TestCase):
         with self.assertRaisesRegex(release_plan.PlanError, "no sha256"):
             release_plan.source_releases(
                 self.descriptor(
-                    "https://github.com/node-q/hbench-datasets/releases/download/sources-a-1.0/tasks.tar.xz",
+                    "https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-a-1.0/tasks.tar.xz",
                     sha256="",
                 )
             )
@@ -60,7 +60,7 @@ class SourceReleasesTest(unittest.TestCase):
     def test_refuses_an_odd_release_path(self):
         with self.assertRaises(release_plan.PlanError):
             release_plan.source_releases(
-                self.descriptor("https://github.com/node-q/hbench-datasets/releases/download/sources-a-1.0/x/y")
+                self.descriptor("https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-a-1.0/x/y")
             )
 
 

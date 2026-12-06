@@ -35,7 +35,7 @@ last set) and by hand:
    anonymous client does, and lists the versions the registry serves, sorted by name and version. A version not
    published yet, or whose package is still private, is left out and named in the job summary. A served version is
    listed only when `cosign verify --certificate-identity
-   https://github.com/node-q/hbench-datasets/.github/workflows/publish.yml@refs/heads/main` passes on its digest; one
+   https://github.com/Actuaria-io/hbench-datasets/.github/workflows/publish.yml@refs/heads/main` passes on its digest; one
    that a failed publish pushed but did not sign is left out and named too. Any other cosign failure, after three
    tries, stops the run, so that the index never drops a dataset because of a network error.
    A version the published `index:latest` lists today that fails verification is never dropped: the run fails,
@@ -53,6 +53,6 @@ Check the signature:
 
 ```bash
 cosign verify ghcr.io/node-q/hbench-datasets/index@sha256:<digest> \
-  --certificate-identity-regexp '^https://github.com/node-q/hbench-datasets/.github/workflows/index.yml@' \
+  --certificate-identity-regexp '^https://github.com/Actuaria-io/hbench-datasets/.github/workflows/index.yml@' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com
 ```

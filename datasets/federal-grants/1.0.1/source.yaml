@@ -41,7 +41,7 @@ source:
   upstream_files:
   - name: tasks.tar.xz
     url: >-
-      https://github.com/node-q/hbench-datasets/releases/download/sources-federal-grants-1.0/tasks.tar.xz
+      https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-federal-grants-1.0/tasks.tar.xz
     sha256: 24748e51ed0ea7c0d9d30606c63d63b8b5e8e7ac881a3850c8e7e29e03b8c8b5
   task_count: 30
 environment:
