@@ -31,6 +31,7 @@ LISTING_FILES = ("listing.yaml", "COVER.md", "listing.json")
 TASK_FACTS = "tasks.json"
 # Read by people choosing a test set, in the Market Place's words (its build refuses these, a price and "!").
 BANNED = re.compile(r"\b(agent\w*|benchmark\w*|expert\w*|teams?|cases?)\b", re.I)
+TEST_TASK = re.compile(r"\btest tasks?\b", re.I)
 MACHINE_ONLY = re.compile(r"node-?q|hbench|ghcr|oci://|licenseref", re.I)
 REPOSITORY_TASK = re.compile(r"(?P<owner>[A-Za-z0-9_.-]+?)__(?P<repo>[A-Za-z0-9_.-]+)-\d+")
 
@@ -64,6 +65,19 @@ def copy_problems(text):
     found += sorted({f"the name {m.group(0).lower()!r}" for m in MACHINE_ONLY.finditer(text)})
     if "!" in text:
         found.append("an exclamation mark")
+    if TEST_TASK.search(text):
+        found.append("'test task' (a reader's word is 'task')")
+    return found
+
+
+def count_problems(cover, tasks):
+    """COVER.md's "What this is" gives the set's task count, and every "<n> tasks" in it is that count."""
+    section = re.search(r"^## What this is\n(.*?)(?=^## |\Z)", cover, re.M | re.S)
+    text = section.group(1) if section else ""
+    found = [f"COVER.md's What this is says {n} tasks, the dataset has {tasks}"
+             for n in re.findall(r"\b(\d+) tasks\b", text) if int(n) != tasks]
+    if not re.search(rf"(?<![\d.-]){tasks}(?![\d.-])", text):
+        found.append(f"COVER.md's What this is does not say the dataset's {tasks} tasks")
     return found
 
 
@@ -86,9 +100,8 @@ def build_listing(version_directory):
     readable += [f"{f['name']} {f['what']}" for f in written["families"]]
     readable += [f"{g['title']} {g['detail']}" for g in written["you_get"]]
     problems = copy_problems("\n".join(readable))
-    # Every "<n> test tasks" a reader sees is the dataset's own count.
-    problems += [f"COVER.md says {n} test tasks, the dataset has {tasks}"
-                 for n in re.findall(r"\b(\d+) test tasks\b", cover) if int(n) != tasks]
+    # "What this is" says how many tasks the set has, and that is the dataset's own count.
+    problems += count_problems(cover, tasks)
     if problems:
         raise ListingError(f"{version_directory}: " + "; ".join(problems))
     if len(written["families"]) > 1 and not (version_directory / TASK_FACTS).is_file():

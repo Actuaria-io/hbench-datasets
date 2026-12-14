@@ -1,8 +1,6 @@
 ## What this is
 
-This test set checks whether an AI can write a correct Python function from a short description. It has 164 test tasks.
-
-Each test task gives a function's signature and its description. The AI writes the function.
+164 Python functions to write from a short description. Each task gives the function's signature and what it should do, and the AI writes it.
 
 ## Where it comes from
 
@@ -14,14 +12,14 @@ This version is made from the HumanEval+ v0.1.10 release.
 
 ## How an answer is checked
 
-The AI's function runs on the original inputs and on the extra ones. Its results are compared with those of the reference solution. This is how EvalPlus checks it.
+The AI's function runs on the original inputs and on the extra ones, and its results are compared with the reference solution's, the way EvalPlus checks them.
 
 ## What it does not cover
 
-- The problems are short and in English. They use only Python and its standard library.
-- They are mostly string, list and arithmetic puzzles. They are not real-world software work.
-- HumanEval has been public since 2021. Models may have seen its problems and solutions in training.
-- Time limits are measured against the reference solution on the machine that runs the check. A slow or busy machine can change a close result.
+- The problems are short and in English, and use only Python and its standard library.
+- They're mostly string, list and arithmetic puzzles, much smaller than the code people write at work.
+- HumanEval has been public since 2021, so models may have seen its problems and solutions in training.
+- Time limits are measured against the reference solution on the machine that runs the check, so a slow or busy machine can change a close result.
 
 ## Licence
 

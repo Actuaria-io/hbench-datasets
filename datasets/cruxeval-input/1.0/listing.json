@@ -6,7 +6,7 @@
   "format": "run-tests",
   "title": "CRUXEval input prediction",
   "summary": "Short Python functions, each with a known output. The AI must find an input that gives that output.",
-  "description": "Each test task shows a short Python function and an output. The AI writes a call to the function. The call passes when the function returns that output within 3 seconds.",
+  "description": "Each task shows a short Python function and an output. The AI writes a call to the function. The call passes when the function returns that output within 3 seconds.",
   "domain": "Coding",
   "group": "coding",
   "status": "published",
@@ -34,7 +34,7 @@
   "lines_title": null,
   "you_get": [
     {
-      "title": "Every test task",
+      "title": "Every task",
       "detail": "Each with its instructions, its environment and the tests that check it."
     },
     {
