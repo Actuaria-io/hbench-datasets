@@ -55,7 +55,7 @@ families:
   name: Electronic submission
   what: Which establishments submit which forms electronically, and by when.
 you_get:
-- title: Every test task
+- title: Every task
   detail: Each with the text of the regulation it needs, its answer key and the check that marks every field right or wrong.
 - title: Free to use
   detail: Under CC BY 4.0, with credit to the source.

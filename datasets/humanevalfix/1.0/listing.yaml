@@ -2,7 +2,7 @@
 # generated from it: python scripts/listing.py datasets/humanevalfix/1.0
 title: HumanEvalFix
 summary: Python functions with one bug each. The AI must fix the bug so that the tests pass.
-description: Each test task shows a Python function with a bug written into it by hand. It also shows the tests
+description: Each task shows a Python function with a bug written into it by hand. It also shows the tests
   that check the function. The AI returns the fixed code. It passes when the tests pass within 10 seconds.
 domain: Coding
 group: coding
@@ -20,7 +20,7 @@ families:
   name: Fix a bug
   what: Fixed code that passes the problem's tests.
 you_get:
-- title: Every test task
+- title: Every task
   detail: Each with its instructions, its environment and the tests that check it.
 - title: Free to use
   detail: Under the Apache License 2.0, with credit to the original authors.

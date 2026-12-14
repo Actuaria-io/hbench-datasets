@@ -6,7 +6,7 @@
   "format": "run-tests",
   "title": "Exercism Polyglot",
   "summary": "Programming exercises in C++, Go, Java, JavaScript, Python and Rust. The AI solves each one so that all its tests pass.",
-  "description": "Each test task gives the AI an exercise as Exercism ships it, with its instructions, starting files and tests. The AI writes the solution. It passes when every test of the exercise passes, run without internet access.",
+  "description": "Each task gives the AI an exercise as Exercism ships it, with its instructions, starting files and tests. The AI writes the solution. It passes when every test of the exercise passes, run without internet access.",
   "domain": "Coding",
   "group": "coding",
   "status": "published",
@@ -18,7 +18,7 @@
   },
   "upstream": {
     "name": "Exercism's exercises in six languages",
-    "by": "Exercism and its volunteers. Each test task names the exercise's authors and contributors.",
+    "by": "Exercism and its volunteers. Each task names the exercise's authors and contributors.",
     "url": "https://github.com/exercism"
   },
   "tasks": 210,
@@ -34,7 +34,7 @@
   "lines_title": null,
   "you_get": [
     {
-      "title": "Every test task",
+      "title": "Every task",
       "detail": "Each with its instructions, its environment and the tests that check it."
     },
     {

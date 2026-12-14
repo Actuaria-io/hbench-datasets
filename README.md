@@ -109,8 +109,9 @@ None of it is published with the dataset.
 | `listing.json` | `listing.yaml` plus what the dataset says: the task count (`source.yaml`, checked against the lock), each repository's task count where `lines: repository`, the licence id and the registry | `python scripts/listing.py datasets/<name>/<version>` |
 
 The unit tests fail when a `listing.json` is stale, when the text uses a word the Market Place refuses ("agent",
-"benchmark", "experts", "team", "cases"), names this repository or its registry, or has an exclamation mark, and
-when `COVER.md`'s "<n> test tasks" is not the dataset's count. Every listed version is free: the Market Place shows
+"benchmark", "experts", "team", "cases") or says "test task" (a reader's word is "task"), names this repository
+or its registry, or has an exclamation mark, and when `COVER.md`'s "What this is" does not give the dataset's task count
+or gives another. Every listed version is free: the Market Place shows
 no price for it. Its release date and digest are recorded in the Market Place's catalog.
 
 ## Running a dataset

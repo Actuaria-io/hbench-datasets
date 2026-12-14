@@ -1,32 +1,30 @@
 ## What this is
 
-This test set checks whether an AI can fix real issues in real Python projects. It has 270 test tasks.
-
-Each test task gives the AI a GitHub issue and the project's code from before the fix. The AI must change the code to resolve the issue.
+270 issues filed on GitHub against real Python projects. Each task gives the AI the issue and the project's code from before it was fixed. The AI changes the code, and the project's own tests decide if it worked.
 
 ## Where it comes from
 
-SWE-bench is by Carlos E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press and Karthik Narasimhan. They collected merged pull requests from popular Python projects on GitHub. Each pull request resolves an issue and adds tests. They kept those whose tests fail before the pull request and pass after it.
+SWE-bench is by Carlos E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press and Karthik Narasimhan. They took merged pull requests from popular Python projects on GitHub, each one fixing an issue and adding tests, and kept those whose tests fail before the pull request and pass after it.
 
-SWE-bench Lite is 300 of its tasks. They were chosen to stand on their own and to run quickly.
+SWE-bench Lite is 300 of those tasks, chosen because each one stands on its own and runs quickly.
 
-This test set keeps only projects under a permissive licence. Matplotlib and pylint are left out. One more task is left out because its tests pass without the fix. That leaves 270 of the 300.
+We kept only projects under a permissive licence, which leaves out Matplotlib and pylint. One more task is left out because its tests pass without the fix. That leaves 270 of the 300.
 
 ## How an answer is checked
 
-Each test task is checked as SWE-bench checks it. The project's own tests run in the test task's container after the AI finishes. The test task passes only when every test for the fix passes and every test that passed before still passes.
+When the AI finishes, the project's own tests run on its copy of the code, as in SWE-bench. A task passes only when the tests for the fix pass and every test that passed before still does.
 
-Each environment is built where the test task runs. It starts from Epoch AI's public image for the task. The project's history after the starting point is removed.
+Each task's computer is built where the task runs, from Epoch AI's public image for it. The project's history after the starting point is removed, so the fix isn't there to read.
 
 ## What it does not cover
 
-- It is 270 of the 300 tasks of SWE-bench Lite. Its score is not directly comparable with one on all 300.
-- Django and sympy are most of the test tasks.
-- The issues and their fixes have been public on GitHub for years. Models may have seen them in training.
+- It's 270 of SWE-bench Lite's 300 tasks, so its score can't be compared directly with a score on all 300.
+- Django and sympy are most of the tasks.
+- The issues and their fixes have been public on GitHub for years, so models may have seen them in training.
 - An AI with internet access can look up the real fix.
-- The environments are Epoch AI's images, built in 2024. A few reference fixes may not pass in them.
-- The tests run in the same container the AI used. An AI that changes the environment's tools can affect the result.
+- The images are Epoch AI's, built in 2024. A few of the original fixes may not pass in them.
+- The tests run on the same computer the AI worked on, so an AI that changes the tools there can change the result.
 
 ## Licence
 
-This test set is free under the Apache License 2.0. The SWE-bench repository is under the MIT License. Each issue and fix keeps its project's licence. The notice that comes with the test set lists each project with its licence.
+This test set is free under the Apache License 2.0. The SWE-bench repository is under the MIT License, and each issue and fix keeps its project's licence. The notice that comes with the test set lists each project with its licence.

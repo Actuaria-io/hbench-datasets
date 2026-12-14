@@ -54,7 +54,7 @@ families:
   name: Data check
   what: Whether awarded amounts add up and types agree, and telling a change of record layout apart from an error.
 you_get:
-- title: Every test task
+- title: Every task
   detail: Each with the data it needs, its answer key and the check that marks every field right or wrong.
 - title: Free to use
   detail: Under CC BY 4.0, with credit to the source.

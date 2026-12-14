@@ -52,7 +52,7 @@ families:
   name: Data checks
   what: Empty cells, identifiers checked against networks and sources, and possible double entries, with no false alarms.
 you_get:
-- title: Every test task
+- title: Every task
   detail: Each with the data it needs, its answer key and the check that marks every field right or wrong.
 - title: Free to use
   detail: Under CC BY 4.0, with credit to the source.

@@ -3,7 +3,7 @@
 title: Multi-SWE-bench
 summary: Real issues from open-source projects in seven languages. The AI must change the code so that the project's
   own tests pass.
-description: Each test task gives the AI a real GitHub issue and the project's code from before the fix. The AI
+description: Each task gives the AI a real GitHub issue and the project's code from before the fix. The AI
   changes the code. It passes only when every test that should pass after the fix does pass.
 domain: Software engineering
 group: coding
@@ -22,10 +22,10 @@ families:
   what: A change to the project's code that resolves a real GitHub issue.
 lines: repository
 you_get:
-- title: Every test task
+- title: Every task
   detail: Each with its instructions, its environment and the tests that check it.
 - title: Free to use
   detail: The task files under the Apache License 2.0 and Multi-SWE-bench's data under CC0, with credit to the original
     authors.
 - title: Runs on your machine
-  detail: Run it with the AI you choose in Actuaria Studio Essentials. Each test task downloads a large image.
+  detail: Run it with the AI you choose in Actuaria Studio Essentials. Each task downloads a large image.

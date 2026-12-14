@@ -6,7 +6,7 @@
   "format": "run-tests",
   "title": "MBPP+",
   "summary": "Entry-level Python problems with many extra tests. The AI writes one function for each problem.",
-  "description": "Each test task gives a short description of one Python function and an example of its use. The AI writes the function. It passes only when it gives the right result on the original tests and on many extra ones.",
+  "description": "Each task gives a short description of one Python function and an example of its use. The AI writes the function. It passes only when it gives the right result on the original tests and on many extra ones.",
   "domain": "Coding",
   "group": "coding",
   "status": "published",
@@ -34,7 +34,7 @@
   "lines_title": null,
   "you_get": [
     {
-      "title": "Every test task",
+      "title": "Every task",
       "detail": "Each with its instructions, its environment and the tests that check it."
     },
     {

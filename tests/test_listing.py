@@ -33,7 +33,8 @@ class Listing(unittest.TestCase):
         return target
 
     def test_banned_words_and_a_wrong_count_are_refused(self):
-        for text, expected in (("An agent fixes it.", "'agent'"), ("It has 12 test tasks.", "says 12 test tasks"),
+        for text, expected in (("An agent fixes it.", "'agent'"), ("It has 12 tasks.", "says 12 tasks"), ("Some tasks.", "does not say"),
+                               ("Each test task is one issue.", "'test task'"),
                                ("Wow!", "exclamation"), ("From hbench.", "'hbench'")):
             target = self.copy()
             (target / "COVER.md").write_text(f"## What this is\n\n{text}\n", encoding="utf-8")

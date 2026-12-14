@@ -6,7 +6,7 @@
   "format": "run-tests",
   "title": "Terminal-Bench 2.0",
   "summary": "Hard, realistic jobs done in a computer terminal. Tests check the result of each one.",
-  "description": "Each test task gives the AI an instruction and its own environment in a container. The AI works in the terminal to do the job. Tests then check the result.",
+  "description": "Each task gives the AI an instruction and its own environment in a container. The AI works in the terminal to do the job. Tests then check the result.",
   "domain": "Terminal work",
   "group": "coding",
   "status": "published",
@@ -18,7 +18,7 @@
   },
   "upstream": {
     "name": "Terminal-Bench 2.0",
-    "by": "The contributors to the Terminal-Bench project. Each test task names its own author.",
+    "by": "The contributors to the Terminal-Bench project. Each task names its own author.",
     "url": "https://github.com/laude-institute/terminal-bench-2"
   },
   "tasks": 89,
@@ -26,7 +26,7 @@
     {
       "kind": "terminal-work",
       "name": "Work in a terminal",
-      "what": "A finished job in a container, from building software to fixing a security hole.",
+      "what": "A finished job on the AI's own computer, such as building software or closing a security hole.",
       "tasks": 89
     }
   ],
@@ -34,7 +34,7 @@
   "lines_title": null,
   "you_get": [
     {
-      "title": "Every test task",
+      "title": "Every task",
       "detail": "Each with its instructions, its environment and the tests that check it."
     },
     {
