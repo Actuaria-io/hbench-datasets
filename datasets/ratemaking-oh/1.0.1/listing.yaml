@@ -12,7 +12,6 @@ description: 'Each task gives the AI the filed documents of one real general lia
 domain: Insurance
 group: insurance
 format: field-graded
-status: draft
 trade: actuaries
 licence:
   name: Creative Commons Attribution 4.0 (CC BY 4.0)

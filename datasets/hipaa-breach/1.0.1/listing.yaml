@@ -10,7 +10,6 @@ description: 'Each task says what happened at an unnamed health care provider, h
 domain: Health compliance
 group: law-compliance
 format: field-graded
-status: draft
 trade: privacy officers
 licence:
   name: Creative Commons Attribution 4.0 (CC BY 4.0)

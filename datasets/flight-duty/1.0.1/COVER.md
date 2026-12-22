@@ -2,8 +2,6 @@
 
 A test set on pilots' flight and duty limits under US rules. Each of its 30 tasks gives one unnamed pilot's schedule, and the AI checks it the way a crew scheduler would. It picks the right table, row and column, keeps local clock times in different time zones apart, tells a flight duty period from other duty and from rest, counts look-back windows to the minute, and spots which condition of a rule fails. The tasks fall into ten kinds of work.
 
-This is a draft. No crew scheduler, pilot, dispatcher, aviation lawyer or FAA official has checked the answers.
-
 ## Where the text comes from
 
 The AI reads one document: 14 CFR Part 117, the FAA's flight and duty limitations and rest requirements for flightcrew members, with Tables A, B and C, as the eCFR showed it on 12 November 2026. We turned the XML into plain text, changed no words and kept every table cell in order. The eCFR is an editorial compilation, not the official legal edition. This test set is not approved or endorsed by the FAA.
@@ -27,6 +25,6 @@ Our tasks, questions and answer keys are under CC BY 4.0. You may use, change an
 
 ## This version
 
-1.0 is the first open version. Its 30 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until crew schedulers have reviewed it.
+1.0 is the first open version. Its 30 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 30 tasks as 1.0; only its short description changed.

@@ -10,7 +10,6 @@ description: 'Each task gives the AI the filed schedule of rates of an Ohio titl
 domain: Insurance
 group: insurance
 format: field-graded
-status: draft
 trade: title underwriters
 licence:
   name: Creative Commons Attribution 4.0 (CC BY 4.0)

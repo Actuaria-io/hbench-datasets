@@ -2,8 +2,6 @@
 
 A test set on the US Geological Survey's earthquake catalog. Each of its 30 tasks gives the AI one extract of the catalog and asks for exact figures. The AI has to read numbers written as text, keep event types, magnitude types and review status apart, group events by UTC and by a stated local clock, work out distances and windows in time and space, and apply a stated formula, such as a b-value or a seismic moment, exactly. It also checks records against each other without raising false alarms. The tasks fall into ten kinds of work, such as depth classes, aftershock sequences and data checks.
 
-This is a draft. No seismologist and nobody at the US Geological Survey has checked the answers.
-
 ## Where the data come from
 
 Every row is real. The records are events of the ANSS Comprehensive Earthquake Catalog (ComCat), which holds earthquake source parameters contributed by seismic networks. We took them from the US Geological Survey's public web service on 15 November 2026, in four requests: events of magnitude 4.5 and above worldwide for 2024, the same for 2025, and smaller events of 2025 in two boxes in North America. Each task holds one extract of those responses. We left out rows and changed nothing else: all 22 columns are kept, and no value was corrected or rounded.
@@ -30,6 +28,6 @@ Our tasks, questions and answer keys are under CC BY 4.0. You may use, change an
 
 ## This version
 
-1.0 is the first open version. Its 30 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until seismologists have reviewed it.
+1.0 is the first open version. Its 30 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 30 tasks as 1.0; only its short description changed.

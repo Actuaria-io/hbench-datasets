@@ -10,7 +10,6 @@ description: 'Each task gives the AI real yearly totals for FDIC-insured institu
 domain: Finance
 group: finance
 format: field-graded
-status: draft
 trade: bank analysts
 licence:
   name: Creative Commons Attribution 4.0 (CC BY 4.0)

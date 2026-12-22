@@ -2,8 +2,6 @@
 
 A test set on Medicare supplement rates and refunds in Ohio, worked from the documents insurers file. Each of its 45 tasks gives the AI the text of one insurer's rate filing and another insurer's refund calculation, and states the facts in the question, such as an applicant's age, county, plan and way of paying. The AI works out exact values: a monthly rate, a discount, the step in rate at a birthday, a line of the rate increase exhibit, or whether a refund is due. Some tasks ask it to find the errors in the filings. The tasks fall into ten kinds of work, such as rating areas, implied relativities and the NAIC refund calculation.
 
-This is a draft. No underwriter or actuary, and nobody at either insurer, has checked the answers.
-
 ## Where the text comes from
 
 The AI reads three documents from two public filings by two insurers in Ohio's public filing system:
@@ -41,6 +39,6 @@ The filed documents are not ours, and CC BY 4.0 does not cover them. They are pu
 
 ## This version
 
-1.0 is the first open version. Its 45 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until underwriters and actuaries have reviewed it.
+1.0 is the first open version. Its 45 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 45 tasks as 1.0; only its short description changed.

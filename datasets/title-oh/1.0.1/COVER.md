@@ -2,8 +2,6 @@
 
 A test set on rating title insurance in Ohio. Each of its 56 tasks gives the AI the schedule of rates that a title insurance rating organization filed, and states the facts in the question, such as the kind of policy, the amount of insurance or the age of a prior policy. The AI works out exact values: an owner's or loan premium by band, the minimum that applies, a reissue, refinance or simultaneous issue rate, an endorsement premium, or a figure in the actuarial memorandum. Some tasks ask it to find the errors in the filed pages. The tasks fall into eleven kinds of work, such as premiums by band, endorsements and the memorandum.
 
-This is a draft. No title underwriter, and nobody at the rating organization, has checked the answers.
-
 ## Where the text comes from
 
 The AI reads fifteen documents from two public rate filings in a state insurance department's public filing system. The first filing holds the 107-page schedule of rates, effective for orders received on or after 1 January 2026, seven of its rate pages, the January 2026 revision of the simultaneous issue rule and the actuarial memorandum as revised after the regulator's objections. The second, later filing adds the rate pages of three endorsements and three manual pages. On 6 November 2026 we checked in the filing system that both filings were in effect and that no later filing replaced them.
@@ -37,6 +35,6 @@ The filed documents are not ours, and CC BY 4.0 does not cover them. They are pu
 
 ## This version
 
-1.0 is the first open version. Its 56 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until title underwriters have reviewed it.
+1.0 is the first open version. Its 56 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 56 tasks as 1.0; only its short description changed.

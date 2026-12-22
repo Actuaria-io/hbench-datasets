@@ -11,7 +11,6 @@ description: 'Each task gives an unnamed driver''s record of duty status as a ta
 domain: Transport
 group: law-compliance
 format: field-graded
-status: draft
 trade: fleet compliance managers
 licence:
   name: Creative Commons Attribution 4.0 (CC BY 4.0)

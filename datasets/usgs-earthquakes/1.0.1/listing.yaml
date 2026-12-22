@@ -10,7 +10,6 @@ description: 'Each task hands the AI one extract of the earthquake catalog, exac
 domain: Natural hazards
 group: research-data
 format: field-graded
-status: draft
 trade: seismologists
 licence:
   name: Creative Commons Attribution 4.0 (CC BY 4.0)

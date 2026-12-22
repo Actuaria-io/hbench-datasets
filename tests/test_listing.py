@@ -1,5 +1,6 @@
 import json
 import pathlib
+import re
 import shutil
 import tempfile
 import unittest
@@ -85,8 +86,25 @@ class TaskFacts(unittest.TestCase):
         self.assertEqual(len(facts), sum(family["tasks"] for family in built["families"]))
         self.assertEqual(sum(task["fields"] for task in facts.values()), built["graded_fields"])
         self.assertEqual(len(facts), sum(built["difficulty"].values()))
-        self.assertEqual(("draft", "payroll specialists", "field-graded"), (built["status"], built["trade"], built["format"]))
+        self.assertEqual(("published", "payroll specialists", "field-graded"), (built["status"], built["trade"], built["format"]))
         self.assertEqual("CC-BY-4.0", built["licence"]["id"])
+
+    def test_a_version_can_still_be_marked_a_draft(self):
+        target = self.copy()
+        path = target / "listing.yaml"
+        text = path.read_text(encoding="utf-8")
+        self.assertNotIn("\nstatus:", text)
+        path.write_text(text.replace("\ntrade:", "\nstatus: draft\ntrade:", 1), encoding="utf-8")
+        built = json.loads(listing.build_listing(target))
+        self.assertEqual(("draft", "payroll specialists"), (built["status"], built["trade"]))
+
+    def test_a_draft_needs_its_trade(self):
+        target = self.copy()
+        path = target / "listing.yaml"
+        text = path.read_text(encoding="utf-8")
+        path.write_text(re.sub(r"\ntrade:[^\n]*", "\nstatus: draft", text, count=1), encoding="utf-8")
+        with self.assertRaisesRegex(listing.ListingError, "trade"):
+            listing.build_listing(target)
 
     def test_tasks_json_must_describe_the_lock_and_the_families(self):
         target = self.copy()

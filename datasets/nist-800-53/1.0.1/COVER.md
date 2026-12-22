@@ -2,8 +2,6 @@
 
 A test set on NIST SP 800-53 Rev. 5, the US federal catalog of security and privacy controls, and the baselines that go with it. Each of its 30 tasks gives the AI tables of the catalog and asks for exact answers, the way a compliance analyst works with it: how many controls a family has, where a withdrawn control went, what the HIGH baseline adds over MODERATE, or a system's control set after tailoring. The tasks fall into ten kinds of work, such as withdrawn controls, baseline comparison, parameters and assessment procedures.
 
-This is a draft. No security compliance analyst, auditor or anyone at NIST has checked the answers.
-
 ## Where the data come from
 
 Nothing in the data is invented. The AI reads the National Institute of Standards and Technology's own machine-readable (OSCAL) release of SP 800-53 Rev. 5, with the assessment procedures of SP 800-53A and the LOW, MODERATE, HIGH and privacy baselines of SP 800-53B. It is catalog version 5.2.0, last modified on 22 October 2026, as NIST's public repository usnistgov/oscal-content held it on 15 November 2026.
@@ -30,6 +28,6 @@ Our tasks, questions and answer keys are under CC BY 4.0. You may use, change an
 
 ## This version
 
-1.0 is the first open version. Its 30 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until security compliance analysts have reviewed it.
+1.0 is the first open version. Its 30 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 30 tasks as 1.0; only its short description changed.

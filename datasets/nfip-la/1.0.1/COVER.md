@@ -2,8 +2,6 @@
 
 A test set on flood insurance in Louisiana, built on FEMA's public data on the National Flood Insurance Program (NFIP). Each of its 54 tasks gives the AI some of FEMA's files and asks for exact figures, the way a claims analyst would work them out. The AI has to read FEMA's codes with FEMA's dictionary, tell an empty field from a zero, keep building, contents and compliance payments apart, count insured units rather than rows, and spot rows that contradict their own fields. The tasks fall into fifteen kinds of work, such as claim payments and repetitive loss. The tasks lean on what is Louisiana's own: named storms such as Katrina, Rita, Ida and Francine, the levee-protected A99 zone and the coastal V zones, tidal overflow as a cause of loss, compliance claims after Katrina, tens of thousands of properties with repeated losses, and communities sanctioned for not taking part in the program.
 
-This is a draft. No claims analyst, and nobody at FEMA, has checked the answers.
-
 ## Where the data come from
 
 Every file is real public data that FEMA publishes through OpenFEMA, its open data service: NFIP claims, NFIP policies, properties with repeated flood losses, the NFIP Community Status Book and residential penetration rates, with FEMA's field dictionary for every column kept. No row was written or made up by us or by an AI. We fetched the files on 6 November 2026. Claims and policies are as FEMA held them on 8 September 2026, the repetitive loss properties on 21 October 2026 and the penetration rates on 3 August 2026, and the community rows were last refreshed on 25 August 2026 (two of them on 18 September 2026). Policies are only those effective in 2024 and 2025, 833,277 Louisiana rows.
@@ -34,6 +32,6 @@ Our tasks, questions and answer keys are under CC BY 4.0. You may use, change an
 
 ## This version
 
-1.0 is the first open version. Its 54 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until claims analysts have reviewed it.
+1.0 is the first open version. Its 54 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 54 tasks as 1.0; only its short description changed.

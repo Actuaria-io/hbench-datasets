@@ -2,8 +2,6 @@
 
 A test set on rating pet health insurance in Ohio. One insurer sells it there as two programs, and each of the 48 tasks works from the documents it filed for them. The question states the facts, such as a dog's breed, its age, the ZIP code and the plan chosen. The AI gives exact values: a breed group, an age or area factor, a discount, a full premium, the monthly payment, a policy term, or the errors in the filings. The tasks fall into ten kinds of work, such as breed classification, ways of paying and the two programs side by side.
 
-This is a draft. No underwriter has checked the answers, and neither has the insurer.
-
 ## Where the text comes from
 
 The AI reads real documents from the insurer's public rate and form filings for Ohio. For the first program, these are its underwriting rules and rate manual, effective 1 May 2026 and filed as rate sheets for new policies only, and its policy form. One task also gets that program's actuarial memorandum, without its exhibits. For the second program, the AI gets its underwriting rules and rate guidelines, effective 2 April 2026. Every filing was confirmed as filed and in effect for the programs and versions used, with nothing replacing it, on 6 November 2026.
@@ -30,6 +28,6 @@ The filed documents are not ours, and CC BY 4.0 does not cover them. They are pu
 
 ## This version
 
-1.0 is the first open version. Its 48 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until underwriters have reviewed it.
+1.0 is the first open version. Its 48 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 48 tasks as 1.0; only its short description changed.

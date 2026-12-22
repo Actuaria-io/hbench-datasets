@@ -2,8 +2,6 @@
 
 A test set of everyday underwriting work on nine lines of business in Ohio. Each of its 40 tasks gives the AI the filed rate and rule documents it needs and states the facts in the question. The AI works out exact values: a premium, a factor, a rule, or the errors in a filed manual. The tasks fall into ten kinds of work, four of each, such as a full premium, schedule rating and return premium on a cancellation. They grade 199 fields in all. As their original sets rate them, 12 are easy, 19 medium and 9 hard.
 
-This is a draft. No underwriter, and nobody at any of the insurers, has checked the answers.
-
 ## Where the text comes from
 
 Every task is copied unchanged from one of nine of our other open test sets, each built on public rate and rule filings from a state insurance department's public filing system. Each task brings the filed documents of the set it comes from, as that set ships them. Only its name, its tags and the hidden marker line in its question differ.
@@ -41,6 +39,6 @@ The filed documents are not ours, and CC BY 4.0 does not cover them. They are pu
 
 ## This version
 
-1.0 is the first open version. Its 40 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until underwriters have reviewed it.
+1.0 is the first open version. Its 40 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 40 tasks as 1.0; only its short description changed.

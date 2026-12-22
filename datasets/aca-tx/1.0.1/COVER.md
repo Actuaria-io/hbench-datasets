@@ -2,8 +2,6 @@
 
 A test set on Texas's individual health plans for plan year 2026, read from public data that CMS publishes. Each of its 46 tasks gives the AI extracts of CMS's public use files and states the facts in the question, such as an age, a rating area or a county. The AI gives exact answers: a monthly rate, a tobacco load, a count, a list of plans, issuers or counties, or a finding in the data itself. The tasks fall into ten kinds of work, such as rates by plan, rating area and age band, service areas and cost sharing.
 
-This is a draft. No underwriter, nobody at CMS and no issuer whose plans are in the files has checked the answers.
-
 ## Where the data come from
 
 Every file is real public data: extracts of three of the Health Insurance Exchange public use files that the Centers for Medicare & Medicaid Services (CMS) publishes for plan year 2026, the Rate, Plan Attributes and Service Area files, as CMS last updated them on 10 August 2026. We downloaded them on 6 November 2026. The issuers submitted the rates and plan data in them to CMS. The extracts keep Texas's rows: 4,277 rows of the Plan Attributes file and 1,954 of the Service Area file. Texas has 203,592 rows in the Rate file, too many to ship whole, so a task that needs rates gets only the rate rows it uses. No column was dropped, and no row was written or made up by us or by an AI.
@@ -32,6 +30,6 @@ Our tasks, questions and answer keys are under CC BY 4.0. You may use, change an
 
 ## This version
 
-1.0 is the first open version. Its 46 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until underwriters have reviewed it.
+1.0 is the first open version. Its 46 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 46 tasks as 1.0; only its short description changed.

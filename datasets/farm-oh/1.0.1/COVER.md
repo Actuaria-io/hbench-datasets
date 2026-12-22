@@ -2,8 +2,6 @@
 
 A test set on rating one insurer's farmowners program in Ohio. Each of its 86 tasks gives the AI the manual the insurer filed and states the facts in the question, such as a dwelling's county, its coverage form and its amount of insurance. The AI gives exact values: a county's zone, a dwelling or outbuilding premium, a credit, a farm liability charge, a deductible, or the stale pages and slips in the manual. The tasks fall into ten kinds of work, such as dwelling rating, farm liability and package rules.
 
-This is a draft. No underwriter has checked the answers, and neither has the insurer.
-
 ## Where the text comes from
 
 The AI reads two documents from one public rate filing for Ohio: the program's farm property and liability manual, effective 1 May 2026, and the filing's one-page actuarial memorandum. The memorandum cites three exhibits that are not in it. The manual's last page, an ISO rating plan, is left out. The filing was confirmed as filed and in effect, with nothing replacing it, on 6 November 2026.
@@ -32,6 +30,6 @@ The filed manual and memorandum are not ours, and CC BY 4.0 does not cover them.
 
 ## This version
 
-1.0 is the first open version. Its 86 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until underwriters have reviewed it.
+1.0 is the first open version. Its 86 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 86 tasks as 1.0; only its short description changed.

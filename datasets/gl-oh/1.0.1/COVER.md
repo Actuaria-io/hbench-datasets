@@ -2,8 +2,6 @@
 
 A test set on rating one insurer's commercial general liability program in Ohio. Each of its 81 tasks gives the AI the manual pages the insurer filed, with its own worked rating examples, and states the facts in the question, such as a contractor's class or the length of a short policy. The AI gives exact values: a minimum premium, the premium for an endorsement, a rating factor, the Ohio rule that takes the place of a countrywide one, or the errors in the filed pages. The tasks fall into nine kinds of work, such as additional coverages, Ohio's own rules and schedule rating.
 
-This is a draft. No underwriter has checked the answers, and neither has the insurer.
-
 ## Where the text comes from
 
 The AI reads real documents from the insurer's public rate filings for Ohio: its countrywide manual exception pages (version 0426), its Ohio exception page and a page of its worked rating examples. A few tasks ask what an earlier version said. They also get the 0226 countrywide pages and the insurer's redlines between versions, and they name the version they ask about. Every filing was confirmed as filed and in effect, with nothing replacing it, on 6 November 2026.
@@ -32,6 +30,6 @@ The filed pages are not ours, and CC BY 4.0 does not cover them. They are public
 
 ## This version
 
-1.0 is the first open version. Its 81 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until underwriters have reviewed it.
+1.0 is the first open version. Its 81 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 81 tasks as 1.0; only its short description changed.

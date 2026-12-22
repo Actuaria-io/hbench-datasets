@@ -11,7 +11,6 @@ description: 'Each task gives the AI rows of NOAA''s Storm Events Database for 2
 domain: Natural hazards
 group: research-data
 format: field-graded
-status: draft
 trade: catastrophe modellers
 licence:
   name: Creative Commons Attribution 4.0 (CC BY 4.0)

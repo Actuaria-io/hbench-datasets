@@ -2,8 +2,6 @@
 
 A test set on US banking data. Each of its 30 tasks asks for figures a bank analyst would work out from the FDIC's public yearly totals for insured institutions: return on assets, the net interest margin, loan quality, growth and consolidation over 92 years, state rankings, and checks of the tables against themselves. The tasks fall into ten kinds of work, such as profitability, asset quality and state rankings.
 
-This is a draft. No bank analyst or accountant, and nobody at the FDIC, has checked the answers.
-
 ## Where the data come from
 
 Every task reads the Federal Deposit Insurance Corporation's historical yearly totals for FDIC-insured institutions, as the summary endpoint of the FDIC's public BankFind Suite API returned them on 15 November 2026. There is one row for each year between 1934 and 2025, for each state, territory or totals row, and for each charter class: commercial banks since 1934, savings institutions since 1984. The AI also gets the FDIC's own definition of every field. We turned the JSON into CSV and changed no value. We kept the fields the FDIC documents, less two that no task needs, and dropped the ones it does not document. Amounts are in thousands of US dollars, as the definitions say. The data are totals and name no bank.
@@ -29,6 +27,6 @@ Our tasks, questions and answer keys are under CC BY 4.0. You may use, change an
 
 ## This version
 
-1.0 is the first open version. Its 30 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until bank analysts have reviewed it.
+1.0 is the first open version. Its 30 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 30 tasks as 1.0; only its short description changed.

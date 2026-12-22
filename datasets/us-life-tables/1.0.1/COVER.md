@@ -2,8 +2,6 @@
 
 A test set on the work an actuary does with a life table. Each of its 30 tasks gives the AI all 36 published United States life tables for 2023 and 2024, and the AI has to choose the right one before it works anything out. The answers are probabilities of survival and death, expectations of life, values at fractional ages and for two lives, insurance and annuity values, net premiums and reserves. Other tasks rebuild one column of a table from another, compare tables, or check a table against itself. The tasks fall into ten kinds of work.
 
-This is a draft. No actuary, demographer or anyone at the National Center for Health Statistics has checked the questions, the conventions they state or the answers.
-
 ## Where the data come from
 
 The AI reads the complete period life tables that the National Center for Health Statistics published with two National Vital Statistics Reports: United States Life Tables, 2024 and United States Life Tables, 2023. There are 18 tables a year: the total population, males and females, and the same three for the Hispanic population and for the non-Hispanic American Indian and Alaska Native, Asian, Black and White populations. Each follows 100,000 births of a made-up group through one year's death rates, so the tables name no person.
@@ -31,6 +29,6 @@ Our tasks, questions and answer keys are under CC BY 4.0. You may use, change an
 
 ## This version
 
-1.0 is the first open version. Its 30 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until actuaries have reviewed it.
+1.0 is the first open version. Its 30 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 30 tasks as 1.0; only its short description changed.

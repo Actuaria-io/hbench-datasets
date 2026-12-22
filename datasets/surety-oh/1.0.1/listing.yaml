@@ -10,7 +10,6 @@ description: 'Each task gives the AI one insurer''s filed contract surety rate m
 domain: Insurance
 group: insurance
 format: field-graded
-status: draft
 trade: surety underwriters
 licence:
   name: Creative Commons Attribution 4.0 (CC BY 4.0)

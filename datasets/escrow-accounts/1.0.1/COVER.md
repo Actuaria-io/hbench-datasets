@@ -2,8 +2,6 @@
 
 A test set on mortgage escrow accounts under US federal rules. Each of its 30 tasks states the facts of one unnamed borrower's escrow account, such as the bills it will pay, a balance and a date. The AI works out what Regulation X requires: the monthly escrow payment and its cushion, a surplus, shortage or deficiency and what the servicer must or may do about it, and the last day for an escrow statement, for answering a notice of error or a request for information, or for a notice before force-placed insurance. The tasks fall into ten kinds of work, such as the escrow analysis, surpluses and force-placed insurance.
 
-This is a draft. No mortgage servicer, compliance practitioner or lawyer, and nobody at the Consumer Financial Protection Bureau, has checked the answers.
-
 ## Where the text comes from
 
 The AI reads one document: Regulation X, the Consumer Financial Protection Bureau's rules under the Real Estate Settlement Procedures Act (12 CFR Part 1024), as the eCFR showed it for 12 November 2026. It gets section 1024.17 on escrow accounts, sections 1024.30, 1024.31 and 1024.34 to 1024.37, and appendix E, which sets out the arithmetic of an escrow analysis. We turned the XML into plain text and changed no words. The rest of Part 1024 is left out, with the definitions of section 1024.2 and the Bureau's official interpretations. The eCFR is an editorial compilation of the Code of Federal Regulations, not an official legal edition of it. This test set is not approved or endorsed by, or associated with, the Bureau.
@@ -27,6 +25,6 @@ Our tasks, questions and answer keys are under CC BY 4.0. You may use, change an
 
 ## This version
 
-1.0 is the first open version. Its 30 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until mortgage servicers have reviewed it.
+1.0 is the first open version. Its 30 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 30 tasks as 1.0; only its short description changed.
