@@ -3,9 +3,10 @@ set -euo pipefail
 
 readonly HBENCH_REPOSITORY=Actuaria-io/hbench
 # hbench moved from node-q to Actuaria-io on 2026-12-06. Attestations created before the move
-# stay filed under the old owner, so they are verified against node-q (--signer-workflow below
-# still pins the repository and workflow the certificates were signed under).
+# stay filed under the old owner: they are fetched from owner node-q and then verified offline
+# against repository node-q/hbench, the name the certificates were signed under.
 readonly HBENCH_ATTESTATION_OWNER=node-q
+readonly HBENCH_ATTESTATION_REPOSITORY=node-q/hbench
 readonly HBENCH_RELEASE_WORKFLOW=node-q/hbench/.github/workflows/release.yml
 
 fail() {
@@ -35,8 +36,16 @@ checksum_lines="$(awk -v name="$archive" '$2 == name' "$download_directory/SHA25
 [[ -n "$checksum_lines" && "$(wc -l <<<"$checksum_lines")" -eq 1 ]] || fail "SHA256SUMS of $release_tag lists $archive no or several times"
 (cd "$download_directory" && sha256sum --check --strict <<<"$checksum_lines")
 
+archive_digest="$(awk '{print $1}' <<<"$checksum_lines")"
+bundle_directory="$download_directory/attestation"
+mkdir -p "$bundle_directory"
+(cd "$bundle_directory" && gh attestation download "$download_directory/$archive" --owner "$HBENCH_ATTESTATION_OWNER")
+bundle="$bundle_directory/sha256:$archive_digest.jsonl"
+[[ -s "$bundle" ]] || fail "no attestation bundle for $archive (expected $bundle)"
+
 gh attestation verify "$download_directory/$archive" \
-  --owner "$HBENCH_ATTESTATION_OWNER" \
+  --bundle "$bundle" \
+  --repo "$HBENCH_ATTESTATION_REPOSITORY" \
   --signer-workflow "$HBENCH_RELEASE_WORKFLOW" \
   --source-ref "refs/tags/$release_tag" \
   --deny-self-hosted-runners
