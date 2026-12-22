@@ -1,7 +1,11 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-readonly HBENCH_REPOSITORY=node-q/hbench
+readonly HBENCH_REPOSITORY=Actuaria-io/hbench
+# hbench moved from node-q to Actuaria-io on 2026-12-06. Attestations created before the move
+# stay filed under the old owner, so they are verified against node-q (--signer-workflow below
+# still pins the repository and workflow the certificates were signed under).
+readonly HBENCH_ATTESTATION_OWNER=node-q
 readonly HBENCH_RELEASE_WORKFLOW=node-q/hbench/.github/workflows/release.yml
 
 fail() {
@@ -32,7 +36,7 @@ checksum_lines="$(awk -v name="$archive" '$2 == name' "$download_directory/SHA25
 (cd "$download_directory" && sha256sum --check --strict <<<"$checksum_lines")
 
 gh attestation verify "$download_directory/$archive" \
-  --repo "$HBENCH_REPOSITORY" \
+  --owner "$HBENCH_ATTESTATION_OWNER" \
   --signer-workflow "$HBENCH_RELEASE_WORKFLOW" \
   --source-ref "refs/tags/$release_tag" \
   --deny-self-hosted-runners
