@@ -2,8 +2,6 @@
 
 A test set on US storm records, the kind of hazard data a catastrophe modeller prepares. Each of its 30 tasks gives the AI rows of NOAA's Storm Events Database for 2024 or 2025 and asks for exact figures. The AI has to tell events apart from episodes and county rows apart from forecast zone rows. It reads damage written with K, M and B suffixes and keeps an empty cell apart from zero. It reads a magnitude whose unit depends on the event type, handles times and time zones as the question states them, joins two files without counting a row twice, and checks records against each other without raising false alarms. The tasks fall into ten kinds of work, such as damage amounts, tornado paths and counts compared year over year.
 
-This is a draft. No catastrophe modeller, meteorologist or actuary, and nobody at NOAA, has checked the answers.
-
 ## Where the data come from
 
 Every task works on real public data, and none of it is made up. The rows come from the Storm Events Database files that NOAA's National Centers for Environmental Information (NCEI) publish for 2024 and 2025, as the National Weather Service entered them. We took the files from NCEI on 15 November 2026. Each task's files are extracts. We kept the rows for one state, one event type or a list of event types, dropped a few columns and rewrote the CSV quoting. Every other value is exactly what NCEI's file holds. The extracts cover five states (Florida, Georgia, Missouri, New York and Texas), tornado segments in every state, and the tropical events of 2024.
@@ -33,6 +31,6 @@ Our tasks, questions and answer keys are under CC BY 4.0. You may use, change an
 
 ## This version
 
-1.0 is the first open version. Its 30 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until catastrophe modellers have reviewed it.
+1.0 is the first open version. Its 30 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 30 tasks as 1.0; only its short description changed.

@@ -2,8 +2,6 @@
 
 A test set on drivers' hours under US federal rules. Each of its 30 tasks gives one unnamed driver's log, and the AI checks it the way a fleet compliance manager would. It tells consecutive hours from accumulated hours and driving from other work, finds the first minute of driving that is not allowed and the limit that forbids it, notices a rest that is ten minutes short, and applies an exception only when every condition is met. The tasks fall into ten kinds of work.
 
-This is a draft. No fleet compliance manager, transport lawyer, enforcement officer or official of the Federal Motor Carrier Safety Administration has checked the answers.
-
 ## Where the text comes from
 
 The AI reads one document: subpart A of the Federal Motor Carrier Safety Administration's hours-of-service rules, 49 CFR Part 395, as the eCFR showed it on 12 November 2026. We turned the XML into plain text and changed no words. We left out subpart B, on electronic logging devices. The two log grids drawn in subpart A are not included; the paragraph that describes the sample day in words is. The eCFR is an editorial compilation, not the official legal edition. This test set is not approved, endorsed or sponsored by the Federal Motor Carrier Safety Administration or the Department of Transportation.
@@ -28,6 +26,6 @@ Our tasks, questions and answer keys are under CC BY 4.0. You may use, change an
 
 ## This version
 
-1.0 is the first open version. Its 30 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until fleet compliance managers have reviewed it.
+1.0 is the first open version. Its 30 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 30 tasks as 1.0; only its short description changed.

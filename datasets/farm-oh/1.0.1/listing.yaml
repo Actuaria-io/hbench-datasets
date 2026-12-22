@@ -10,7 +10,6 @@ description: 'Each task gives the AI the farm property and liability manual one 
 domain: Insurance
 group: insurance
 format: field-graded
-status: draft
 trade: underwriters
 licence:
   name: Creative Commons Attribution 4.0 (CC BY 4.0)

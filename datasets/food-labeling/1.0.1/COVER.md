@@ -2,8 +2,6 @@
 
 A test set on US nutrition labeling. Each of its 30 tasks describes an unnamed food through its lab values, product category, serving and package. The AI applies the Food and Drug Administration's labeling rules the way a regulatory specialist would: it rounds each nutrient by its own range and step, picks the right Daily Value, works out serving sizes from reference amounts, chooses the label format, and tests a nutrient content claim against its exact limits. The tasks fall into ten kinds of work, such as declared values, calories and compliance tolerance.
 
-This is a draft. No regulatory specialist and nobody at the Food and Drug Administration has checked the answers.
-
 ## Where the text comes from
 
 The AI reads eight sections of 21 CFR Part 101, the Food and Drug Administration's food labeling regulations: nutrition labeling (101.9), reference amounts customarily consumed (101.12), and the nutrient content claims of 101.13, 101.54, 101.56, 101.60, 101.61 and 101.62. The text is as the eCFR showed it for 12 November 2026. We turned its XML into plain text and changed no words. The 14 pictures of sample labels are not reproduced, and one paragraph of 101.9 on publications incorporated by reference is left out; no task needs either. The eCFR is an editorial compilation, not the official legal edition. This test set is not approved or endorsed by, or associated with, the Food and Drug Administration.
@@ -28,6 +26,6 @@ Our tasks, questions and answer keys are under CC BY 4.0. You may use, change an
 
 ## This version
 
-1.0 is the first open version. Its 30 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until regulatory specialists have reviewed it.
+1.0 is the first open version. Its 30 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 30 tasks as 1.0; only its short description changed.

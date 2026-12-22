@@ -2,8 +2,6 @@
 
 A test set on family and medical leave under US federal law. Each of its 30 tasks gives the facts about one unnamed employee and employer, and the AI applies the Department of Labor's FMLA regulations the way a leave administrator would. It tests eligibility and coverage on the right dates, turns intermittent leave into a share of the employee's own workweek, keeps several 12-month periods apart, combines military caregiver leave with other leave, and gives notice and certification deadlines as dates. The tasks fall into ten kinds of work.
 
-This is a draft. No leave administrator, employment lawyer or Department of Labor official has checked the answers.
-
 ## Where the text comes from
 
 The AI reads one document: 29 CFR Part 825, the regulations under the Family and Medical Leave Act, as the eCFR showed them on 12 November 2026. We turned the XML into plain text and changed no words. We left out subpart G, on other laws, employer practices and collective agreements, which no task uses. The eCFR is an editorial compilation, not the official legal edition. This test set is not approved or endorsed by the Department of Labor.
@@ -27,6 +25,6 @@ Our tasks, questions and answer keys are under CC BY 4.0. You may use, change an
 
 ## This version
 
-1.0 is the first open version. Its 30 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until leave administrators have reviewed it.
+1.0 is the first open version. Its 30 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 30 tasks as 1.0; only its short description changed.

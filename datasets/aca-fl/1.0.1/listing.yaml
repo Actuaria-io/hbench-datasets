@@ -11,7 +11,6 @@ description: 'Each task gives the AI extracts of CMS''s public use files for Flo
 domain: Insurance
 group: insurance
 format: field-graded
-status: draft
 trade: underwriters
 licence:
   name: Creative Commons Attribution 4.0 (CC BY 4.0)

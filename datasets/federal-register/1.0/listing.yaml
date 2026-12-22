@@ -13,7 +13,6 @@ description: 'Every task gives the AI the same files: the Federal Register''s re
 domain: Regulatory research
 group: research-data
 format: field-graded
-status: draft
 trade: regulatory analysts
 licence:
   name: Creative Commons Attribution 4.0 (CC BY 4.0)

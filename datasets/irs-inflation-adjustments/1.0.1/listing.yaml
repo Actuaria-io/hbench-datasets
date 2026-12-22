@@ -13,7 +13,6 @@ description: 'Each task states an unnamed taxpayer''s facts, such as a filing st
 domain: Finance
 group: finance
 format: field-graded
-status: draft
 trade: tax preparers
 licence:
   name: Creative Commons Attribution 4.0 (CC BY 4.0)

@@ -10,7 +10,7 @@
   "domain": "Insurance",
   "group": "insurance",
   "trade": "underwriters",
-  "status": "draft",
+  "status": "published",
   "pricing": "free",
   "licence": {
     "id": "CC-BY-4.0",

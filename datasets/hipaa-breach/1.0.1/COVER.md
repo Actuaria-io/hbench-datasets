@@ -2,8 +2,6 @@
 
 A test set on health privacy under US federal law. Each of its 29 tasks describes an incident or a request at an unnamed health care provider, health plan or business associate. The AI applies the HIPAA regulations the way a privacy officer would: it decides whether an incident is a breach, finds whose knowledge starts the clock, tells "more than 500" from "500 or more", gives the latest date for each notice, meets the time limits for requests, and reads the right row of the penalty table. The tasks fall into ten kinds of work.
 
-This is a draft. No privacy officer, lawyer or official of the Department of Health and Human Services has checked the answers.
-
 ## Where the text comes from
 
 The AI reads ten parts of the Department of Health and Human Services' regulations in Title 45 of the Code of Federal Regulations: the breach notification rule (Part 164, Subpart D), the definitions in 160.103, 164.103 and 164.501, the rights of access, amendment and accounting (164.524, 164.526 and 164.528), the administrative requirements in 164.530, the civil money penalty rules (Part 160, Subpart D) and the yearly adjusted penalty amounts (Part 102). The text is as the eCFR showed it on 12 November 2026. We turned the XML into plain text and changed no words. The eCFR is an editorial compilation, not the official legal edition. This test set is not approved or endorsed by the Department of Health and Human Services or any other agency.
@@ -27,6 +25,6 @@ Our tasks, questions and answer keys are under CC BY 4.0. You may use, change an
 
 ## This version
 
-1.0 is the first open version. Its 29 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until privacy officers have reviewed it.
+1.0 is the first open version. Its 29 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 29 tasks as 1.0; only its short description changed.

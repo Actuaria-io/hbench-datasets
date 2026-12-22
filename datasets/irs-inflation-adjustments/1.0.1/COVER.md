@@ -2,8 +2,6 @@
 
 A test set on the tax amounts the Internal Revenue Service adjusts for inflation each year. Each of its 29 tasks states an unnamed taxpayer's facts, such as a filing status, a taxable income, an age or a gift. The AI reads the amounts for 2025 and 2026 and applies them: the tax from the rate tables, the standard deduction, capital gains rates, the alternative minimum tax exemption, the earned income credit, the kiddie tax, and gift and estate exclusions. The tasks fall into ten kinds of work, such as tax from the rate table, filing status and changes between the two years.
 
-This is a draft. No tax preparer and nobody at the Internal Revenue Service has checked the answers.
-
 ## Where the text comes from
 
 The AI reads two IRS revenue procedures as the Internal Revenue Bulletin publishes them. Rev. Proc. 2025-32 (Bulletin 2025-45, 3 November 2025) sets the amounts for tax year 2026 and replaces two of the 2025 items. Rev. Proc. 2024-40 (Bulletin 2024-45, 4 November 2024) set the amounts for tax year 2025. We took both from the Bulletin's web edition on 15 November 2026, when no revenue procedure for 2027 had appeared yet, and turned them into plain text with no words changed. Only the revenue procedures are kept, less the closing section that names their author. The web edition was not compared with the printed one. This test set is not approved, endorsed, sponsored or authorized by, or associated with, the Internal Revenue Service or the Department of the Treasury.
@@ -25,6 +23,6 @@ Our tasks, questions and answer keys are under CC BY 4.0. You may use, change an
 
 ## This version
 
-1.0 is the first open version. Its 29 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until tax preparers have reviewed it.
+1.0 is the first open version. Its 29 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 29 tasks as 1.0; only its short description changed.

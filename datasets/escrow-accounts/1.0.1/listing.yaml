@@ -11,7 +11,6 @@ description: 'Each task states the facts of an unnamed borrower''s escrow accoun
 domain: Finance
 group: finance
 format: field-graded
-status: draft
 trade: mortgage servicers
 licence:
   name: Creative Commons Attribution 4.0 (CC BY 4.0)

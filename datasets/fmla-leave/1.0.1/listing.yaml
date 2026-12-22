@@ -11,7 +11,6 @@ description: 'Each task gives the facts about one unnamed employee and employer:
 domain: Employment law
 group: law-compliance
 format: field-graded
-status: draft
 trade: leave administrators
 licence:
   name: Creative Commons Attribution 4.0 (CC BY 4.0)

@@ -2,8 +2,6 @@
 
 A test set on general liability ratemaking, built on one real rate filing made in Ohio. Each of its 27 tasks gives the AI the filed documents as text and asks it to redo part of the insurer's rate indication exactly, the way an actuary reviewing the filing would. The tasks fall into nine kinds of work, such as development factors, ultimate losses, trend and Ohio's loss cost multiplier. Some ask where the exhibits disagree with each other or with their own notes.
 
-This is a draft. No actuary has checked the answers, and neither has the insurer.
-
 ## Where the text comes from
 
 The AI reads three documents of one general liability rate filing, taken from a public filing system: the insurer's countrywide rate indication with its ten exhibits, its Ohio adoption form with the loss cost multiplier calculation, and its Ohio manual exception page. The filing was confirmed as filed and in effect, with nothing replacing it, on 6 November 2026. We also add a short index page of our own that lists the documents and the indication's pages.
@@ -32,6 +30,6 @@ The filed documents are not ours, and CC BY 4.0 does not cover them. They are pu
 
 ## This version
 
-1.0 is the first open version. Its 27 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until actuaries have reviewed it.
+1.0 is the first open version. Its 27 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 27 tasks as 1.0; only its short description changed.

@@ -2,7 +2,7 @@
 
 Some of the datasets here are node-q's own test sets, published under the Creative Commons Attribution 4.0
 International licence (CC BY 4.0). Each asks an AI for exact answers from real public documents, such as a federal
-regulation, and checks every field of the answer against its answer key. They are drafts: nobody in the trade has
+regulation, and checks every field of the answer against its answer key. Nobody in the trade has
 reviewed their answers yet, and each version's NOTICE and COVER.md say so.
 
 ## What the licence covers

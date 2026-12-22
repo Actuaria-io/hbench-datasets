@@ -2,8 +2,6 @@
 
 A test set on Ohio's Medicare Advantage and stand-alone Part D plans for contract year 2026, read from public files that CMS publishes. Each of its 52 tasks gives the AI extracts of four CMS files and states the facts in the question. Where a task needs a federal figure the files don't hold, such as the standard Part D deductible or the Part B premium, the question gives it. The AI gives exact answers: a premium component, a count of plans, a list of plan segments or counties, a star rating, an enrollment total, or a finding in the files themselves. The tasks fall into eleven kinds of work, such as premiums and how they are built, special needs plans and star ratings.
 
-This is a draft. No underwriter, nobody at CMS and no plan sponsor has checked the answers.
-
 ## Where the data come from
 
 Every file is real public data from the Centers for Medicare & Medicaid Services (CMS), all for contract year 2026, the year in effect when we downloaded them on 6 November 2026. Each is a free download from cms.gov with no login and no data use agreement:
@@ -36,6 +34,6 @@ Our tasks, questions and answer keys are under CC BY 4.0. You may use, change an
 
 ## This version
 
-1.0 is the first open version. Its 52 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until underwriters have reviewed it.
+1.0 is the first open version. Its 52 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 52 tasks as 1.0; only its short description changed.

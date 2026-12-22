@@ -2,8 +2,6 @@
 
 A test set on ICD-10-CM, the US diagnosis code set, read exactly as the US government publishes it. Each of its 30 tasks gives the AI lines of the published files and asks for exact answers: which codes are valid for submission and which are headers, how many valid codes sit under a header, which codes one release added, removed or reworded, or where two of the publisher's files disagree. The tasks fall into ten kinds of work, such as code lookup, the hierarchy and release changes. No task asks the AI to pick a code for a clinical record.
 
-This is a draft. No certified coder or clinician, and nobody at NCHS or CMS, has checked the answers.
-
 ## Where the data come from
 
 Every line the AI reads comes from the ICD-10-CM files of the National Center for Health Statistics (NCHS), part of the Centers for Disease Control and Prevention (CDC), as NCHS and the Centers for Medicare & Medicaid Services (CMS) publish them. They are available on the agencies' websites at no charge. We used the order files, codes files and addenda of two releases, 1 October 2025 (FY2026) and 1 October 2024 (FY2025), the publisher's two descriptions of the file layouts, and tables taken from the FY2026 tabular list. We fetched them on 15 November 2026.
@@ -35,4 +33,4 @@ Our tasks, questions and answer keys are under CC BY 4.0. You may use, change an
 
 ## This version
 
-1.0.1 has the same 30 tasks as 1.0. The only change is in the credit to the agencies in each task, which now names Actuaria.io as the publisher. It stays a draft until medical coders have reviewed it.
+1.0.1 has the same 30 tasks as 1.0. The only change is in the credit to the agencies in each task, which now names Actuaria.io as the publisher.

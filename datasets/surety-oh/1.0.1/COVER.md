@@ -2,8 +2,6 @@
 
 A test set on rating contract surety bonds in Ohio. Each of its 47 tasks gives the AI one insurer's filed contract surety rate manual and states the facts in the question: the contractor's rate plan tier, the class of work, the contract price and how long the work will take. The AI works out exact values, such as a premium layered across the bands of the rate table, a surcharge for a long contract, a maintenance guarantee or a schedule rating credit held to Ohio's cap. The tasks fall into nine kinds of work, such as layered rates, contract price changes and checks of the manual itself.
 
-This is a draft. No surety underwriter, and nobody at the insurer, has checked the answers.
-
 ## Where the text comes from
 
 The AI reads one document: an insurer's Surety Contract Rate Manual, its countrywide contract surety rating plan as revised on 18 May 2026. It comes from a public rate filing in a state insurance department's public filing system and runs to 31 pages. We turned the filed PDF into text with pdftotext and changed nothing, so the page headers, the table layouts and the manual's own errors are as filed. The manual prints no edition or effective date of its own. On 6 November 2026 we checked in the filing system that the filing was in effect and that no later filing replaced it.
@@ -31,6 +29,6 @@ The rate manual is not ours, and CC BY 4.0 does not cover it. It is part of a pu
 
 ## This version
 
-1.0 is the first open version. Its 47 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until surety underwriters have reviewed it.
+1.0 is the first open version. Its 47 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 47 tasks as 1.0; only its short description changed.

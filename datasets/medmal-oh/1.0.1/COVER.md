@@ -2,8 +2,6 @@
 
 A test set on rating medical professional liability for physicians and surgeons in Ohio, with two insurers' filed programs. Each of its 50 tasks gives the AI both insurers' manuals and states the facts in the question, such as a doctor's specialty, county, limits and claims record. The AI gives exact values: a class and its rate, a territory, a limits factor, a claims-made or tail premium, a credit held to its cap, a full premium, or the errors in the filings. Some tasks rate the same doctor at both insurers. The tasks fall into eleven kinds of work, such as tail coverage, schedule rating and full premiums.
 
-This is a draft. No underwriter has checked the answers, and neither has either insurer.
-
 ## Where the text comes from
 
 The AI reads six documents from two public rate filings for Ohio. The first insurer's are its Ohio Manual of Rates and Rules, effective 1 August 2026, and its filing exhibits. The second insurer's are its countrywide general rules, its Ohio exception pages, its Ohio rate pages and its 2025 summary of schedule rating, filed together as one manual. Where the countrywide and Ohio pages differ, the tasks follow the Ohio pages, as the countrywide rules direct. Each filing was confirmed as filed and in effect, with nothing replacing it, on 6 November 2026.
@@ -30,6 +28,6 @@ The filed documents are not ours, and CC BY 4.0 does not cover them. They are pu
 
 ## This version
 
-1.0 is the first open version. Its 50 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until underwriters have reviewed it.
+1.0 is the first open version. Its 50 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 50 tasks as 1.0; only its short description changed.

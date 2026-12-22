@@ -10,7 +10,6 @@ description: 'Each task gives the AI the text of one insurer''s filed rate page 
 domain: Insurance
 group: insurance
 format: field-graded
-status: draft
 trade: underwriters and actuaries
 licence:
   name: Creative Commons Attribution 4.0 (CC BY 4.0)

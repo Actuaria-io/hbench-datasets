@@ -10,7 +10,6 @@ description: 'Each task gives the AI extracts of FEMA''s public flood insurance 
 domain: Insurance
 group: insurance
 format: field-graded
-status: draft
 trade: claims analysts
 licence:
   name: Creative Commons Attribution 4.0 (CC BY 4.0)

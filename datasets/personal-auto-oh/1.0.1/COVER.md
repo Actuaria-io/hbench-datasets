@@ -2,8 +2,6 @@
 
 A test set on rating one insurer's private passenger auto program in Ohio. Each of its 60 tasks gives the AI documents the insurer filed and states the facts in the question, such as a vehicle's model and year, a driver's insurance score or a given tier. The AI gives exact values: a vehicle symbol, a garaging or driver factor, a partial premium in the filed rate order, a discount, a fee, a rule, or the errors in the filing. The tasks fall into 13 kinds of work, such as vehicle symbols, fees and the policy term.
 
-This is a draft. No underwriter has checked the answers, and neither has the insurer.
-
 ## Where the text comes from
 
 The AI reads real documents from one public rate, rule and form filing for a new auto program in Ohio: the rules, whole pages taken from the rate pages, three vehicle symbol lists with the method behind them, the policy form, the explanatory memorandum and two sheets of a filed tier workbook. Each task gets only the pages it needs. The rules and rate pages were confirmed as filed and in effect, with nothing replacing them, on 6 November 2026.
@@ -33,6 +31,6 @@ The filed documents are not ours, and CC BY 4.0 does not cover them. They are pu
 
 ## This version
 
-1.0 is the first open version. Its 60 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until underwriters have reviewed it.
+1.0 is the first open version. Its 60 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 60 tasks as 1.0; only its short description changed.

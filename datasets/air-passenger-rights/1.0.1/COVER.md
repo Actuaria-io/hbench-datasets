@@ -2,8 +2,6 @@
 
 A test set on the rights of air passengers under US federal rules. Each of its 30 tasks describes one passenger's problem with an unnamed airline. The AI works out what the Department of Transportation's rules say the airline owes: whether a passenger bumped from a flight is owed compensation and how much, whether a schedule change counts as significant, what must be refunded and by which date, when a delayed bag's fee comes back, and what a tarmac delay or a travel credit requires. The tasks fall into ten kinds of work, such as refund deadlines, baggage liability and tarmac delays.
 
-This is a draft. No customer support specialist, no lawyer and nobody at the Department of Transportation has checked the answers.
-
 ## Where the text comes from
 
 The AI reads five parts of Title 14 of the Code of Federal Regulations, the Department of Transportation's consumer protection rules for air passengers: Part 250 on oversold flights, Part 254 on domestic baggage liability, Part 259 on enhanced protections for passengers, Part 260 on refunds of fares and extra fees, and Part 262 on travel credits when a serious communicable disease keeps someone from flying. The text is as the eCFR showed it for 12 November 2026. We turned its XML into plain text and changed no words. The eCFR is an editorial compilation, not the official legal edition. This test set is not approved or endorsed by, or associated with, the Department of Transportation, the Office of the Federal Register or the Government Publishing Office.
@@ -28,6 +26,6 @@ Our tasks, questions and answer keys are under CC BY 4.0. You may use, change an
 
 ## This version
 
-1.0 is the first open version. Its 30 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until customer support specialists have reviewed it.
+1.0 is the first open version. Its 30 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 30 tasks as 1.0; only its short description changed.

@@ -2,8 +2,6 @@
 
 A test set on rating one insurer's commercial property program in Ohio. Each of its 75 tasks gives the AI the manual pages the insurer filed and states the facts in the question, such as a building's construction and its amount of insurance. The AI gives exact values: a limit factor read between table rows, a rate or premium after a given step, the charge for an endorsement, a flood premium, or the errors in the filed pages. The tasks fall into fourteen kinds of work, such as flood, schedule rating and Ohio's own rules.
 
-This is a draft. No underwriter has checked the answers, and neither has the insurer.
-
 ## Where the text comes from
 
 The AI reads real documents from the insurer's public rate filings for Ohio: its countrywide manual exception pages (edition 0426) and its Ohio exception page (edition 0226). Both were confirmed as filed and in effect, with nothing replacing them, on 6 November 2026. A few tasks ask what an earlier edition said. They name the edition, and for them the files also hold the 0226 countrywide pages and the insurer's redlines between editions.
@@ -32,6 +30,6 @@ The filed pages are not ours, and CC BY 4.0 does not cover them. They are public
 
 ## This version
 
-1.0 is the first open version. Its 75 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until underwriters have reviewed it.
+1.0 is the first open version. Its 75 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 75 tasks as 1.0; only its short description changed.

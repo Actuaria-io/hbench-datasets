@@ -11,7 +11,6 @@ description: 'Each task gives an unnamed pilot''s facts: where the pilot is accl
 domain: Transport
 group: law-compliance
 format: field-graded
-status: draft
 trade: crew schedulers
 licence:
   name: Creative Commons Attribution 4.0 (CC BY 4.0)

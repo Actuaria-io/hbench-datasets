@@ -2,8 +2,6 @@
 
 A test set on rating one insurer's errors and omissions program in Ohio. Each of its 67 tasks gives the AI the rating manuals and policy forms the insurer filed and states the facts in the question, such as an accounting firm's revenue or the date a claim was made. The AI gives exact values: a base premium, a rating factor, a full premium, an extended reporting premium, or whether a claim is covered. The professions are lawyers, accountants, architects and engineers, miscellaneous professionals, real estate professionals and insurance agencies. The tasks fall into fourteen kinds of work, such as cyber, extended reporting and Ohio's own rules.
 
-This is a draft. No underwriter has checked the answers, and neither has the insurer.
-
 ## Where the text comes from
 
 The AI reads real documents from one public filing for Ohio: the insurer's rating manuals for each profession, its Ohio state exceptions pages, its countrywide cyber endorsement rules, and the policy forms and endorsements a question needs. The filing was confirmed as filed and in effect, with nothing replacing it, on 6 November 2026.
@@ -30,6 +28,6 @@ The filed manuals and forms are not ours, and CC BY 4.0 does not cover them. The
 
 ## This version
 
-1.0 is the first open version. Its 67 tasks are the ones we used privately before, so their answer keys are public now. It stays a draft until underwriters have reviewed it.
+1.0 is the first open version. Its 67 tasks are the ones we used privately before, so their answer keys are public now.
 
 1.0.1 has the same 67 tasks as 1.0; only its short description changed.
