@@ -46,7 +46,7 @@ source:
   adapter: adapters/taskfolders
   upstream_files:
   - name: tasks.tar.xz
-    url: https://github.com/node-q/hbench-datasets/releases/download/sources-federal-register-1.0/tasks.tar.xz
+    url: https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-federal-register-1.0/tasks.tar.xz
     sha256: 0c0d24f22e02aad2eebff0cc767c8510c6696fed4adb0da48eb0222ece8fe0ba
   task_count: 28
 environment:

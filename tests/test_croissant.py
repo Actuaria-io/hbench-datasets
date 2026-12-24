@@ -16,7 +16,7 @@ REPOSITORY = "ghcr.io/node-q/hbench-datasets/terminal-bench"
 DIGEST_HEX = "0123456789abcdef" * 4
 DIGEST = f"sha256:{DIGEST_HEX}"
 DATE_PUBLISHED = "2026-10-22"
-RUN_URL = "https://github.com/node-q/hbench-datasets/actions/runs/1"
+RUN_URL = "https://github.com/Actuaria-io/hbench-datasets/actions/runs/1"
 CROISSANT_REQUIRED_PROPERTIES = (
     "@context",
     "@type",
@@ -81,7 +81,7 @@ class TerminalBenchCroissantTest(unittest.TestCase):
         self.assertEqual(self.document["datePublished"], DATE_PUBLISHED)
         self.assertEqual(
             self.document["url"],
-            "https://github.com/node-q/hbench-datasets/tree/main/datasets/terminal-bench/2.0",
+            "https://github.com/Actuaria-io/hbench-datasets/tree/main/datasets/terminal-bench/2.0",
         )
 
     def test_names_the_upstream_revision_it_was_derived_from(self):
@@ -143,7 +143,7 @@ class TerminalBenchCroissantTest(unittest.TestCase):
         self.assertFalse(any("by tag" in limitation for limitation in document["rai:dataLimitations"]))
         self.assertEqual(
             document["url"],
-            "https://github.com/node-q/hbench-datasets/tree/main/datasets/terminal-bench/2.0.1",
+            "https://github.com/Actuaria-io/hbench-datasets/tree/main/datasets/terminal-bench/2.0.1",
         )
 
     def test_upstream_images_are_stated_as_pinned_upstream(self):
@@ -170,7 +170,7 @@ class GeneratedCroissantTest(unittest.TestCase):
         )
         self.assertIn(
             "Every task's environment image is ghcr.io/node-q/hbench-envs:humaneval-plus-1.0, built by node-q from "
-            "images/images.yaml in https://github.com/node-q/hbench-datasets and pinned by digest.",
+            "images/images.yaml in https://github.com/Actuaria-io/hbench-datasets and pinned by digest.",
             document["rai:dataLimitations"],
         )
         self.assertEqual(document["license"], "https://spdx.org/licenses/Apache-2.0.html")

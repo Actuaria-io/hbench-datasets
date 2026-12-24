@@ -21,7 +21,7 @@ from adapters.swebench import licences
 from adapters.swebench.adapter import UPSTREAM_FILE_NAME, load_rows
 from adapters.swebench.datasets import dataset_named
 
-PUBLISHED_REPOSITORY_URL = "https://github.com/node-q/hbench-datasets"
+PUBLISHED_REPOSITORY_URL = "https://github.com/Actuaria-io/hbench-datasets"
 REPORT_URL = f"{PUBLISHED_REPOSITORY_URL}/security/advisories/new"
 SWEBENCH_LICENCE = pathlib.Path(__file__).resolve().parent / "grader" / "swebench" / "LICENSE"
 VENDORED_FILES = pathlib.Path(__file__).resolve().parent / "grader" / "vendored-files.json"

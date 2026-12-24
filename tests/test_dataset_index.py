@@ -85,7 +85,7 @@ class BuildIndexTest(unittest.TestCase):
 
     def test_the_schema_is_hbench_s(self):
         schema = json.loads(dataset_index.INDEX_SCHEMA_PATH.read_text(encoding="utf-8"))
-        self.assertEqual(schema["$id"], "https://github.com/node-q/hbench/blob/master/assets/schemas/dataset-index.v1.json")
+        self.assertEqual(schema["$id"], "https://github.com/Actuaria-io/hbench/blob/master/assets/schemas/dataset-index.v1.json")
 
 
 class ResolveTest(unittest.TestCase):
@@ -116,10 +116,10 @@ class VerifyTest(unittest.TestCase):
         command = run.call_args.args[0]
         self.assertEqual(command[:2], ["cosign", "verify"])
         self.assertEqual(
-            command[command.index("--certificate-identity") + 1],
-            "https://github.com/node-q/hbench-datasets/.github/workflows/publish.yml@refs/heads/main",
+            command[command.index("--certificate-identity-regexp") + 1],
+            r"^https://github\.com/(node-q|Actuaria-io)/hbench-datasets/\.github/workflows/publish\.yml@refs/heads/main$",
         )
-        self.assertNotIn("--certificate-identity-regexp", command)
+        self.assertNotIn("--certificate-identity", command)
         self.assertEqual(command[command.index("--certificate-oidc-issuer") + 1], "https://token.actions.githubusercontent.com")
         self.assertEqual(command[-1], f"{NAMESPACE}/terminal-bench@{DIGEST_A}")
         self.assertIsNotNone(run.call_args.kwargs["env"].get("DOCKER_CONFIG"))

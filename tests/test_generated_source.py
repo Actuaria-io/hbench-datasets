@@ -138,7 +138,7 @@ class FilledImageLockTest(GeneratedSourceTestCase):
         self.assertEqual(
             packed["source"],
             {
-                "git_url": "https://github.com/node-q/hbench-datasets.git",
+                "git_url": "https://github.com/Actuaria-io/hbench-datasets.git",
                 "commit": generated_source.repository_commit(),
                 "path": "adapters/humaneval_plus",
                 "task_count": 3,

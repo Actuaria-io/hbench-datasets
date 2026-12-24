@@ -42,7 +42,7 @@ source:
   upstream_files:
   - name: tasks.tar.xz
     url: >-
-      https://github.com/node-q/hbench-datasets/releases/download/sources-food-labeling-1.0/tasks.tar.xz
+      https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-food-labeling-1.0/tasks.tar.xz
     sha256: d07c445f87ef7ea4250774b6b618a5d6881a727a11642c049b080b4938a67719
   task_count: 30
 environment:

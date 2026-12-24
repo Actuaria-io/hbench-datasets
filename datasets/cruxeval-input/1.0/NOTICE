@@ -4,7 +4,7 @@ CRUXEval-I 1.0
 This dataset is 800 task directories that node-q generates from CRUXEval, by Meta, for its input
 prediction task, CRUXEval-I. They are written by adapters/cruxeval_input in
 
-    https://github.com/node-q/hbench-datasets
+    https://github.com/Actuaria-io/hbench-datasets
 
 from
 

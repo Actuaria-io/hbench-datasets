@@ -14,7 +14,7 @@ BUILT_DIGEST = "sha256:" + "9" * 64
 REPOSITORY = "ghcr.io/node-q/hbench-datasets/terminal-bench"
 DIGEST = "sha256:" + "0123456789abcdef" * 4
 HBENCH_VERSION = "v0.3.0"
-RUN_URL = "https://github.com/node-q/hbench-datasets/actions/runs/1"
+RUN_URL = "https://github.com/Actuaria-io/hbench-datasets/actions/runs/1"
 
 
 class ReleaseNotesTest(unittest.TestCase):
@@ -60,7 +60,7 @@ class ReleaseNotesTest(unittest.TestCase):
         self.assertIn(f"--certificate-identity-regexp '{release_notes.MIRROR_CERTIFICATE_IDENTITY_REGEXP}'", notes)
         self.assertEqual(
             release_notes.MIRROR_CERTIFICATE_IDENTITY_REGEXP,
-            "^https://github.com/node-q/hbench-datasets/.github/workflows/mirror-images.yml@",
+            "^https://github.com/(node-q|Actuaria-io)/hbench-datasets/.github/workflows/mirror-images.yml@",
         )
         self.assertIn("the only difference from terminal-bench@2.0", notes)
 

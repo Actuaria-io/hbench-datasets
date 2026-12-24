@@ -4,7 +4,7 @@ BigCodeBench 1.0
 This dataset is 1,135 task directories that node-q generates from BigCodeBench, by the BigCode
 project. They are written by adapters/bigcodebench in
 
-    https://github.com/node-q/hbench-datasets
+    https://github.com/Actuaria-io/hbench-datasets
 
 from the v0.1.4 split of the Hugging Face dataset bigcode/bigcodebench, at revision
 b74c0d0bf70d2c0bc459be537895cca163007f1a:

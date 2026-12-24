@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/node-q/hbench-datasets/blob/main/schema/source.v1.json",
+  "$id": "https://github.com/Actuaria-io/hbench-datasets/blob/main/schema/source.v1.json",
   "title": "hbench dataset source descriptor, version 1",
   "description": "Where a dataset version's task directories come from, and what the published dataset declares. Stored at datasets/<name>/<version>/source.yaml.",
   "type": "object",

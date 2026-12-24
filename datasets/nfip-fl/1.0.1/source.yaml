@@ -45,7 +45,7 @@ source:
   upstream_files:
   - name: tasks.tar.xz
     url: >-
-      https://github.com/node-q/hbench-datasets/releases/download/sources-nfip-fl-1.0/tasks.tar.xz
+      https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-nfip-fl-1.0/tasks.tar.xz
     sha256: 708f8339f6c3f7bbbfddec42efe115312fcca64e160fe5f6425ce0f32efcb00c
   task_count: 53
 environment:

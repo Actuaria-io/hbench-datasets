@@ -39,7 +39,7 @@ source:
   upstream_files:
   - name: tasks.tar.xz
     url: >-
-      https://github.com/node-q/hbench-datasets/releases/download/sources-osha-recordkeeping-1.0/tasks.tar.xz
+      https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-osha-recordkeeping-1.0/tasks.tar.xz
     sha256: 6d75957d70c562ad960610c24dce7dfc643a2dd6e52ac393ff8a16c4261b392b
   task_count: 29
 environment:

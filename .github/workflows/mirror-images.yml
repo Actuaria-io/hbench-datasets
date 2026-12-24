@@ -28,7 +28,7 @@ env:
   VERSION: ${{ inputs.version }}
   REGISTRY: ghcr.io
   IMAGES_PER_SHARD: 10
-  CERTIFICATE_IDENTITY_REGEXP: ^https://github.com/node-q/hbench-datasets/.github/workflows/mirror-images.yml@
+  CERTIFICATE_IDENTITY_REGEXP: ^https://github.com/(node-q|Actuaria-io)/hbench-datasets/.github/workflows/mirror-images.yml@
   CERTIFICATE_OIDC_ISSUER: https://token.actions.githubusercontent.com
   CRANE_VERSION: v0.22.1
   # The SHA-256 of go-containerregistry_Linux_x86_64.tar.gz in google/go-containerregistry's v0.22.1 checksums.txt.

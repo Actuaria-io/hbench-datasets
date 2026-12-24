@@ -17,7 +17,7 @@ no index; it fails on the same condition. It also leaves out each version supers
 replaces with another, once that other is in the index: the registry still serves it by name, but hbench no longer
 lists it. The index is the JSON
 layer of <namespace>/index:latest, which hbench reads to list the namespace's datasets
-(assets/schemas/dataset-index.v1.json in node-q/hbench, schema/dataset-index.v1.json here). Entries are sorted by
+(assets/schemas/dataset-index.v1.json in Actuaria-io/hbench, schema/dataset-index.v1.json here). Entries are sorted by
 name, then version.
 """
 
@@ -37,7 +37,8 @@ from source_descriptor import DESCRIPTOR_FILENAME, REPOSITORY_ROOT, load_descrip
 
 INDEX_SCHEMA_PATH = REPOSITORY_ROOT / "schema" / "dataset-index.v1.json"
 UNSERVED = re.compile(r"not found|unauthorized|denied|forbidden|manifest unknown|name unknown", re.IGNORECASE)
-CERTIFICATE_IDENTITY = "https://github.com/node-q/hbench-datasets/.github/workflows/publish.yml@refs/heads/main"
+# Either org: versions published before the move to Actuaria-io (2026-12-06) are signed as node-q/hbench-datasets.
+CERTIFICATE_IDENTITY_REGEXP = r"^https://github\.com/(node-q|Actuaria-io)/hbench-datasets/\.github/workflows/publish\.yml@refs/heads/main$"
 CERTIFICATE_OIDC_ISSUER = "https://token.actions.githubusercontent.com"
 # What cosign says when the digest carries no signature by that identity, as opposed to a network or registry error.
 UNSIGNED = re.compile(
@@ -71,7 +72,7 @@ def cosign_verify(reference, attempts=VERIFY_ATTEMPTS, sleep=time.sleep):
     """True when reference (<repository>@<digest>) is signed by publish.yml on main, False when it is not signed so."""
     command = [
         "cosign", "verify",
-        "--certificate-identity", CERTIFICATE_IDENTITY,
+        "--certificate-identity-regexp", CERTIFICATE_IDENTITY_REGEXP,
         "--certificate-oidc-issuer", CERTIFICATE_OIDC_ISSUER,
         reference,
     ]

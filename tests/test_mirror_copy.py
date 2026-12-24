@@ -5,7 +5,7 @@ import images_lock
 import mirror_copy
 
 MIRROR_REPOSITORY = "ghcr.io/node-q/hbench-envs/terminal-bench"
-IDENTITY = "^https://github.com/node-q/hbench-datasets/.github/workflows/mirror-images.yml@"
+IDENTITY = "^https://github.com/(node-q|Actuaria-io)/hbench-datasets/.github/workflows/mirror-images.yml@"
 ISSUER = "https://token.actions.githubusercontent.com"
 SOURCE_DIGEST = "sha256:" + "1" * 64
 OTHER_DIGEST = "sha256:" + "2" * 64

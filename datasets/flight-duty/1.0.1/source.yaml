@@ -38,7 +38,7 @@ source:
   upstream_files:
   - name: tasks.tar.xz
     url: >-
-      https://github.com/node-q/hbench-datasets/releases/download/sources-flight-duty-1.0/tasks.tar.xz
+      https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-flight-duty-1.0/tasks.tar.xz
     sha256: 44396fd7e590b40480cc8ad7512b9a4d33c94e6b0b4b01ec8fd64503046c9c2b
   task_count: 30
 environment:

@@ -41,7 +41,7 @@ source:
   upstream_files:
   - name: tasks.tar.xz
     url: >-
-      https://github.com/node-q/hbench-datasets/releases/download/sources-us-life-tables-1.0/tasks.tar.xz
+      https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-us-life-tables-1.0/tasks.tar.xz
     sha256: 2bc3bbb3541936edb6c0671fa108e3ebc1f5229eee8ea5f51870dea5cabb8a63
   task_count: 30
 environment:

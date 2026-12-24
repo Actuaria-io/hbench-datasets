@@ -83,7 +83,7 @@ jobs:
           python-version: "3.12"
       - name: Install the pinned Python packages
         run: python -m pip install --require-hashes -r requirements.txt
-      - name: Install hbench, verifying SHA256SUMS and its build provenance
+      - name: Install hbench, verifying SHA256SUMS
         env:
           GH_TOKEN: ${{ github.token }}
         run: scripts/install-hbench.sh "$HBENCH_VERSION" "$RUNNER_TEMP/hbench"

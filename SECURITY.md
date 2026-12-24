@@ -1,7 +1,7 @@
 # Security
 
 To report a problem with a published dataset, use GitHub's private vulnerability reporting:
-[Report a vulnerability](https://github.com/node-q/hbench-datasets/security/advisories/new), on this
+[Report a vulnerability](https://github.com/Actuaria-io/hbench-datasets/security/advisories/new), on this
 repository's Security tab. Please don't open a public issue.
 
 Problems worth reporting include a signature or attestation that does not verify, a tag that
@@ -12,4 +12,4 @@ dataset published against its licence. Include the reference and its digest
 Published versions are never changed. When one is bad, we publish a fixed version and name the
 affected versions in the advisory.
 
-Problems in hbench itself go to [node-q/hbench](https://github.com/node-q/hbench).
+Problems in hbench itself go to [Actuaria-io/hbench](https://github.com/Actuaria-io/hbench).

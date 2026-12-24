@@ -7,7 +7,7 @@ DATASETS_DIR = REPOSITORY_ROOT / "datasets"
 SCHEMA_PATH = REPOSITORY_ROOT / "schema" / "source.v1.json"
 DESCRIPTOR_FILENAME = "source.yaml"
 SUPERSEDED_PATH = REPOSITORY_ROOT / "superseded.yaml"
-PUBLISHED_REPOSITORY_URL = "https://github.com/node-q/hbench-datasets"
+PUBLISHED_REPOSITORY_URL = "https://github.com/Actuaria-io/hbench-datasets"
 
 
 class UniqueKeySafeLoader(yaml.SafeLoader):

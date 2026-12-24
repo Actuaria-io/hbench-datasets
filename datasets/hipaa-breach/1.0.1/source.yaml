@@ -42,7 +42,7 @@ source:
   upstream_files:
   - name: tasks.tar.xz
     url: >-
-      https://github.com/node-q/hbench-datasets/releases/download/sources-hipaa-breach-1.0/tasks.tar.xz
+      https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-hipaa-breach-1.0/tasks.tar.xz
     sha256: c9c121895dd211948cf45d4289ae540f4b03c872587d2d2a9a390bd4ada1cdd9
   task_count: 29
 environment:

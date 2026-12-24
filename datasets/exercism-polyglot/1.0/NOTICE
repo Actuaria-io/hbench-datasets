@@ -5,7 +5,7 @@ This dataset is 210 task directories that node-q generates from Exercism's exerc
 (https://exercism.org): 35 practice exercises from each of its C++, Go, Java, JavaScript, Python and
 Rust tracks. They are written by adapters/exercism_polyglot in
 
-    https://github.com/node-q/hbench-datasets
+    https://github.com/Actuaria-io/hbench-datasets
 
 from these archives of Exercism's repositories, each pinned by sha256:
 

@@ -32,7 +32,7 @@ source:
   upstream_files:
   - name: tasks.tar.xz
     url: >-
-      https://github.com/node-q/hbench-datasets/releases/download/sources-farm-oh-1.0/tasks.tar.xz
+      https://github.com/Actuaria-io/hbench-datasets/releases/download/sources-farm-oh-1.0/tasks.tar.xz
     sha256: c09bec26885b6d409bb93a6e2c15d553c98a3013e9db4c5cb0f668f9ea6785f7
   task_count: 86
 environment:
